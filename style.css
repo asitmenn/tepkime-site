@@ -393,3 +393,8 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .miktar-bas{margin:6px 0 0;font-size:15px;font-weight:600}
 .secim-fiyat .birim,.secim-fiyat .miktar-not{display:block;font-size:12px;font-weight:500;color:var(--ikinci);margin-top:2px}
 .secim input:checked+.secim-ic .birim,.secim input:checked+.secim-ic .miktar-not{color:var(--ikinci);font-weight:500}
+/* Kurucu sözü */
+.kurucu-soz{margin:0;padding:4px 0 4px 18px;border-left:3px solid var(--rec);display:flex;flex-direction:column;gap:8px}
+.kurucu-soz p{margin:0;font-size:18px;line-height:1.5;color:var(--yazi)}
+.kurucu-soz strong{font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.kurucu-soz cite{font-style:normal;font-size:13px;color:var(--ikinci)}
