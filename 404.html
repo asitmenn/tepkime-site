@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795822593">
+<link rel="stylesheet" href="/style.css?v=1795822935">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -121,7 +121,7 @@
           <div class="secimler"><label class="secim"><input type="radio" name="paket" value="tek" data-ad="Tek seferlik anlaşma" data-fiyat="70000" data-donem="tek"><span class="secim-ic"><span class="secim-ust"><b>Tek seferlik anlaşma</b></span><span class="secim-fiyat" data-paket-fiyat>70.000 ₺ tek seferlik</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="50000" data-donem="ay" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat" data-paket-fiyat>50.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="40000" data-donem="ay"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat" data-paket-fiyat>40.000 ₺ / ay</span></span></label></div>
           <div class="miktar" data-paketli>
             <p class="miktar-bas">İçerik sayısı</p>
-            <div class="secimler"><label class="secim"><input type="radio" name="miktar" value="4" data-ek="0" checked><span class="secim-ic"><span class="secim-ust"><b>4 Reels + 4 Story</b></span><span class="secim-fiyat"><span data-miktar-fiyat>Pakete dahil</span><span class="birim" data-birim-fiyat></span></span></span></label><label class="secim"><input type="radio" name="miktar" value="8" data-ek="35000"><span class="secim-ic"><span class="secim-ust"><b>8 Reels + 8 Story</b><em>Önerilen</em></span><span class="secim-fiyat"><span data-miktar-fiyat>+35.000 ₺ / ay</span><span class="birim" data-birim-fiyat></span></span></span></label><label class="secim"><input type="radio" name="miktar" value="12" data-ek="60000"><span class="secim-ic"><span class="secim-ust"><b>12 Reels + 12 Story</b></span><span class="secim-fiyat"><span data-miktar-fiyat>+60.000 ₺ / ay</span><span class=miktar-not>2 çekim günü</span><span class="birim" data-birim-fiyat></span></span></span></label></div>
+            <div class="secimler"><label class="secim"><input type="radio" name="miktar" value="4" data-ek="0" checked><span class="secim-ic"><span class="secim-ust"><b>4 Reels + 4 Story</b></span><span class="secim-fiyat"><span data-miktar-fiyat>Pakete dahil</span><span class="birim" data-birim-fiyat></span></span></span></label><label class="secim"><input type="radio" name="miktar" value="8" data-ek="20000"><span class="secim-ic"><span class="secim-ust"><b>8 Reels + 8 Story</b><em>Önerilen</em></span><span class="secim-fiyat"><span data-miktar-fiyat>+20.000 ₺ / ay</span><span class="birim" data-birim-fiyat></span></span></span></label><label class="secim"><input type="radio" name="miktar" value="12" data-ek="35000"><span class="secim-ic"><span class="secim-ust"><b>12 Reels + 12 Story</b></span><span class="secim-fiyat"><span data-miktar-fiyat>+35.000 ₺ / ay</span><span class=miktar-not>2 çekim günü</span><span class="birim" data-birim-fiyat></span></span></span></label></div>
           </div>
           <ul class="dahil"><li data-dahil-miktar>Her ay 4 Reels + 4 Story</li><li data-dahil-cekim>Ayda 1 çekim günü</li><li>Çekim ve kurgu</li><li>İçerikler 3 iş günü içinde onayınızda</li><li>Her içerik için 1 revize</li></ul>
           <label class="ek-satir paylasim paketsiz"><input type="radio" name="paket" value="paketsiz" data-ad="Paketsiz, sadece hizmet" data-fiyat="0" data-donem="">
@@ -135,7 +135,7 @@
               <span class="secim-ic"><span class="secim-ust"><b>Ben ya da çalışanım</b></span><span class="secim-fiyat">Pakete dahil</span></span></label>
             <label class="secim" data-paketli><input type="radio" name="yuz" value="ekip">
               <span class="secim-ic"><span class="secim-ust"><b>Tepkime ekibinden biri</b></span><span class="secim-fiyat">+5.000 ₺ / ay</span></span></label>
-            <label class="secim"><input type="checkbox" name="fen-video" value="1">
+            <label class="secim"><input type="radio" name="yuz" value="fenomen">
               <span class="secim-ic"><span class="secim-ust"><b>Fenomen</b><em>+ story hediye</em></span><span class="secim-fiyat">Fenomenle video · 20.000 ₺’den</span></span></label>
           </div>
           <div class="fen-acilir" data-fen-video-alan hidden>
@@ -246,7 +246,9 @@
 (function(){
   var az = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var vids = document.querySelectorAll('video[data-oto]');
-  if (az) { vids.forEach(function(v){ v.controls = true; }); }
+  // Veri tasarrufu açık ya da 2G hızındaysa video kendiliğinden inmez: poster görünür, isteyen dokunup oynatır.
+  var bag = navigator.connection || {}, yavas = !!bag.saveData || /(^|-)2g$/.test(bag.effectiveType || '');
+  if (az || yavas) { vids.forEach(function(v){ v.controls = true; }); }
   else if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function(es){ es.forEach(function(e){
       var v = e.target; if (e.isIntersecting) { v.play().catch(function(){}); } else { v.pause(); }
@@ -274,6 +276,7 @@
   var TUR_AD = { story: 'story paylaşımı', davet: 'açılış / özel gün daveti' };
   function reklamTur(){ return qa('input[name="fen-tur"]:checked').map(function(x){ return x.value; }); }
   function reklamUcret(x, tr){ return tr.reduce(function(t, k){ return t + (+x.getAttribute('data-' + k)); }, 0); }
+  function fenomenYuz(){ return q('input[name="yuz"]:checked').value === 'fenomen'; }
   function secili(k){ return qa('input[name="fenomen-' + k + '"]:checked'); }
   function kim(x){ return x.getAttribute('data-ad') + ' (@' + x.value + ', ' + x.getAttribute('data-tk') + ')'; }
   function grafikAdet(){ var v = parseInt(q('[data-grafik-adet]').value, 10); if (!(v >= 1)) v = 1; if (v > 60) v = 60; return v; }
@@ -288,10 +291,10 @@
       if (tek) s.tek += f; else s.aylik += f;
       ekle(pk.getAttribute('data-ad') + ' · ' + n + ' Reels + ' + n + ' Story', tl(f) + bir);
       if (q('input[name="yuz"]:checked').value === 'ekip') { if (tek) s.tek += EKIP; else s.aylik += EKIP; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(EKIP) + bir); }
-      else ekle('Videolarda siz ya da çalışanınız', 'Dahil');
+      else if (!fenomenYuz()) ekle('Videolarda siz ya da çalışanınız', 'Dahil');
     } else ekle('Paketsiz, sadece hizmet', '');
 
-    var videoAcik = q('input[name="fen-video"]').checked, vs = videoAcik ? secili('v') : [];
+    var videoAcik = fenomenYuz(), vs = videoAcik ? secili('v') : [];
     var tr = reklamTur(), rs = tr.length ? secili('r') : [];
     var taban = 0, farkli = {};
     vs.forEach(function(x){
@@ -352,7 +355,7 @@
     }
     qa('[data-paketli]').forEach(function(el){ el.hidden = paketsiz; });
     q('[data-yuz-secim]').classList.toggle('tek', paketsiz);
-    q('[data-fen-video-alan]').hidden = !q('input[name="fen-video"]').checked;
+    q('[data-fen-video-alan]').hidden = !fenomenYuz();
     var tr = reklamTur();
     q('[data-fen-reklam-alan]').hidden = !tr.length;
     q('[data-davet-tarih]').hidden = tr.indexOf('davet') < 0;
@@ -412,6 +415,12 @@
   qa('[data-wa-git]').forEach(function(b){ b.addEventListener('click', function(){ git(mesaj()); }); });
   qa('[data-wa-toplu]').forEach(function(b){ b.addEventListener('click', function(){ git(toplu()); }); });
 
+  var fenR = q('input[name="yuz"][value="fenomen"]'), fenOnce = false;
+  fenR.parentNode.addEventListener('pointerdown', function(){ fenOnce = fenR.checked; });
+  fenR.addEventListener('click', function(){
+    if (fenOnce && q('input[name="paket"]:checked').value === 'paketsiz') { q('input[name="yuz"][value="kendi"]').checked = true; ciz(); }
+    fenOnce = false;
+  });
   qa('#hizmet input, #hizmet select').forEach(function(i){ i.addEventListener('change', ciz); });
   var ga = q('[data-grafik-adet]');
   ga.addEventListener('input', function(){ q('input[name="ek"][value="grafik"]').checked = true; ciz(); });
