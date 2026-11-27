@@ -384,3 +384,7 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .fen-acilir,.fen-secici{display:flex;flex-direction:column;gap:12px;min-width:0}
 .fen-tarih{max-width:260px}
 .fen-tarih input{color-scheme:dark}
+/* Paket: 4 seçenek (tek seferlik · 3 ay · 12 ay · paketsiz) */
+.secimler.dort{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:900px){.secimler.dort{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.secimler.dort{grid-template-columns:minmax(0,1fr)}}

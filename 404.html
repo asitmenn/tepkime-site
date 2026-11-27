@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795821791">
+<link rel="stylesheet" href="/style.css?v=1795821890">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -117,7 +117,7 @@
       <div class="adimlar-form">
         <fieldset class="adim">
           <legend><span class="no">1</span>Paket</legend>
-          <div class="secimler"><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="50000" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat">50.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="40000"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat">40.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paketsiz" data-ad="Paket istemiyorum" data-fiyat="0"><span class="secim-ic"><span class="secim-ust"><b>Paket istemiyorum</b></span><span class="secim-fiyat">Sadece ek hizmet alacağım</span></span></label></div>
+          <div class="secimler dort"><label class="secim"><input type="radio" name="paket" value="tek" data-ad="Tek seferlik anlaşma" data-fiyat="70000" data-donem="tek"><span class="secim-ic"><span class="secim-ust"><b>Tek seferlik anlaşma</b></span><span class="secim-fiyat">70.000 ₺ tek seferlik</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="50000" data-donem="ay" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat">50.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="40000" data-donem="ay"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat">40.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paketsiz" data-ad="Paket istemiyorum" data-fiyat="0" data-donem=""><span class="secim-ic"><span class="secim-ust"><b>Paket istemiyorum</b></span><span class="secim-fiyat">Sadece ek hizmet alacağım</span></span></label></div>
           <ul class="dahil"><li>Her ay 4 Reels + 4 Story</li><li>Ayda 1 çekim günü</li><li>Çekim ve kurgu</li><li>İçerikler 3 iş günü içinde onayınızda</li><li>Her içerik için 1 revize</li></ul>
         </fieldset>
 
@@ -276,9 +276,10 @@
     function ekle(sol, sag, msj){ s.satirlar.push([sol, sag]); s.mesaj.push(msj || (sol + (sag ? ' — ' + sag : ''))); }
     var pk = q('input[name="paket"]:checked');
     if (pk.value !== 'paketsiz') {
-      var f = +pk.getAttribute('data-fiyat'); s.aylik += f;
-      ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(f) + ' / ay');
-      if (q('input[name="yuz"]:checked').value === 'ekip') { s.aylik += EKIP; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(EKIP) + ' / ay'); }
+      var f = +pk.getAttribute('data-fiyat'), tek = pk.getAttribute('data-donem') === 'tek', bir = tek ? '' : ' / ay';
+      if (tek) s.tek += f; else s.aylik += f;
+      ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(f) + bir);
+      if (q('input[name="yuz"]:checked').value === 'ekip') { if (tek) s.tek += EKIP; else s.aylik += EKIP; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(EKIP) + bir); }
       else ekle('Videolarda siz ya da çalışanınız', 'Dahil');
     } else ekle('Paket yok', '', 'Paket istemiyorum');
 
