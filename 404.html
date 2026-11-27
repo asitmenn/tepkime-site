@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795822053">
+<link rel="stylesheet" href="/style.css?v=1795822193">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -117,8 +117,12 @@
       <div class="adimlar-form">
         <fieldset class="adim">
           <legend><span class="no">1</span>Paket</legend>
-          <div class="secimler"><label class="secim"><input type="radio" name="paket" value="tek" data-ad="Tek seferlik anlaşma" data-fiyat="70000" data-donem="tek"><span class="secim-ic"><span class="secim-ust"><b>Tek seferlik anlaşma</b></span><span class="secim-fiyat">70.000 ₺ tek seferlik</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="50000" data-donem="ay" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat">50.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="40000" data-donem="ay"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat">40.000 ₺ / ay</span></span></label></div>
-          <ul class="dahil"><li>Her ay 4 Reels + 4 Story</li><li>Ayda 1 çekim günü</li><li>Çekim ve kurgu</li><li>İçerikler 3 iş günü içinde onayınızda</li><li>Her içerik için 1 revize</li></ul>
+          <div class="secimler"><label class="secim"><input type="radio" name="paket" value="tek" data-ad="Tek seferlik anlaşma" data-fiyat="70000" data-donem="tek"><span class="secim-ic"><span class="secim-ust"><b>Tek seferlik anlaşma</b></span><span class="secim-fiyat" data-paket-fiyat>70.000 ₺ tek seferlik</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="50000" data-donem="ay" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat" data-paket-fiyat>50.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="40000" data-donem="ay"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat" data-paket-fiyat>40.000 ₺ / ay</span></span></label></div>
+          <div class="miktar" data-paketli>
+            <p class="miktar-bas">İçerik sayısı</p>
+            <div class="secimler"><label class="secim"><input type="radio" name="miktar" value="4" data-ek="0" checked><span class="secim-ic"><span class="secim-ust"><b>4 Reels + 4 Story</b></span><span class="secim-fiyat"><span data-miktar-fiyat>Pakete dahil</span><span class="birim" data-birim-fiyat></span></span></span></label><label class="secim"><input type="radio" name="miktar" value="8" data-ek="35000"><span class="secim-ic"><span class="secim-ust"><b>8 Reels + 8 Story</b><em>Önerilen</em></span><span class="secim-fiyat"><span data-miktar-fiyat>+35.000 ₺ / ay</span><span class="birim" data-birim-fiyat></span></span></span></label><label class="secim"><input type="radio" name="miktar" value="12" data-ek="60000"><span class="secim-ic"><span class="secim-ust"><b>12 Reels + 12 Story</b></span><span class="secim-fiyat"><span data-miktar-fiyat>+60.000 ₺ / ay</span><span class=miktar-not>2 çekim günü</span><span class="birim" data-birim-fiyat></span></span></span></label></div>
+          </div>
+          <ul class="dahil"><li data-dahil-miktar>Her ay 4 Reels + 4 Story</li><li data-dahil-cekim>Ayda 1 çekim günü</li><li>Çekim ve kurgu</li><li>İçerikler 3 iş günü içinde onayınızda</li><li>Her içerik için 1 revize</li></ul>
           <label class="ek-satir paylasim paketsiz"><input type="radio" name="paket" value="paketsiz" data-ad="Paketsiz, sadece hizmet" data-fiyat="0" data-donem="">
             <span class="kutu yuvarlak" aria-hidden="true"></span><span class="ek-ad"><b>Paketsiz, sadece hizmet</b><span>Paket almadan fenomen ve ek hizmetleri seçin</span></span></label>
         </fieldset>
@@ -209,7 +213,7 @@
 <section id="sss" class="bolum" aria-labelledby="sss-h">
   <div class="kap sss-in">
     <div class="bolum-bas"><h2 id="sss-h">Sık sorulanlar</h2></div>
-    <div class="sss"><details><summary>Kamera karşısına geçmek zorunda mıyım?</summary><p>Hayır. İsterseniz içeriklerde siz ya da çalışanınız yer alır; istemezseniz ekibimizden bir sunucu ya da bir fenomen anlatır.</p></details><details><summary>Seçim yapınca ödeme yapıyor muyum?</summary><p>Hayır. Seçimleriniz WhatsApp&#x27;ta hazır bir mesaj olarak bize gelir. Fiyatı konuşup anlaştıktan sonra ödeme çekim günü yapılır.</p></details><details><summary>Birden çok fenomen seçebilir miyim?</summary><p>Evet. 5 fenomen seçtiğinizde %10, 10 fenomen seçtiğinizde %20 indirim uygulanır. Tüm fenomen ağımızla kampanya için WhatsApp&#x27;tan yazın, size özel fiyat çıkaralım.</p></details><details><summary>Fenomenden neler alabilirim?</summary><p>Fenomenle video çekebilir, fenomenin hesabında tek seferlik story paylaşımı alabilir ya da fenomeni açılışınıza veya özel gününüze davet edebilirsiniz. Videoda ve davette 1 story hediye. Videoyu fenomenin kendi hesabında da paylaşmasını isterseniz fenomen başına 20.000 ₺ eklenir. Davette İzmir dışı yol ve konaklama ayrıca hesaplanır.</p></details><details><summary>Fiyata neler dahil?</summary><p>Ayda bir çekim günü, 4 Reels ve 4 story&#x27;nin çekimi ve kurgusu, her içerik için bir revize. Ekibimizden sunucu isterseniz aylık 5.000 ₺ eklenir.</p></details><details><summary>Sözleşme var mı?</summary><p>Evet, iki tarafı da güvenceye alan bir sözleşme var. WhatsApp&#x27;tan gönderilir; “okudum, onaylıyorum” yanıtınızla yürürlüğe girer.</p></details><details><summary>Hangi şehirlerde çalışıyorsunuz?</summary><p>İzmir&#x27;den başladık. Diğer şehirler için de WhatsApp&#x27;tan yazabilirsiniz.</p></details></div>
+    <div class="sss"><details><summary>Kamera karşısına geçmek zorunda mıyım?</summary><p>Hayır. İsterseniz içeriklerde siz ya da çalışanınız yer alır; istemezseniz ekibimizden bir sunucu ya da bir fenomen anlatır.</p></details><details><summary>Seçim yapınca ödeme yapıyor muyum?</summary><p>Hayır. Seçimleriniz WhatsApp&#x27;ta hazır bir mesaj olarak bize gelir. Fiyatı konuşup anlaştıktan sonra ödeme çekim günü yapılır.</p></details><details><summary>Birden çok fenomen seçebilir miyim?</summary><p>Evet. 5 fenomen seçtiğinizde %10, 10 fenomen seçtiğinizde %20 indirim uygulanır. Tüm fenomen ağımızla kampanya için WhatsApp&#x27;tan yazın, size özel fiyat çıkaralım.</p></details><details><summary>Fenomenden neler alabilirim?</summary><p>Fenomenle video çekebilir, fenomenin hesabında tek seferlik story paylaşımı alabilir ya da fenomeni açılışınıza veya özel gününüze davet edebilirsiniz. Videoda ve davette 1 story hediye. Videoyu fenomenin kendi hesabında da paylaşmasını isterseniz fenomen başına 20.000 ₺ eklenir. Davette İzmir dışı yol ve konaklama ayrıca hesaplanır.</p></details><details><summary>Fiyata neler dahil?</summary><p>Ayda bir çekim günü, 4 Reels ve 4 story&#x27;nin çekimi ve kurgusu, her içerik için bir revize. 8 ya da 12 içerik isterseniz paketin üzerine eklenir (12 içerikte ayda 2 çekim günü). Ekibimizden sunucu isterseniz aylık 5.000 ₺ eklenir.</p></details><details><summary>Sözleşme var mı?</summary><p>Evet, iki tarafı da güvenceye alan bir sözleşme var. WhatsApp&#x27;tan gönderilir; “okudum, onaylıyorum” yanıtınızla yürürlüğe girer.</p></details><details><summary>Hangi şehirlerde çalışıyorsunuz?</summary><p>İzmir&#x27;den başladık. Diğer şehirler için de WhatsApp&#x27;tan yazabilirsiniz.</p></details></div>
   </div>
 </section>
 
@@ -279,8 +283,9 @@
     var pk = q('input[name="paket"]:checked');
     if (pk.value !== 'paketsiz') {
       var f = +pk.getAttribute('data-fiyat'), tek = pk.getAttribute('data-donem') === 'tek', bir = tek ? '' : ' / ay';
+      var mk = q('input[name="miktar"]:checked'), n = +mk.value; f += +mk.getAttribute('data-ek');
       if (tek) s.tek += f; else s.aylik += f;
-      ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(f) + bir);
+      ekle(pk.getAttribute('data-ad') + ' · ' + n + ' Reels + ' + n + ' Story', tl(f) + bir);
       if (q('input[name="yuz"]:checked').value === 'ekip') { if (tek) s.tek += EKIP; else s.aylik += EKIP; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(EKIP) + bir); }
       else ekle('Videolarda siz ya da çalışanınız', 'Dahil');
     } else ekle('Paketsiz, sadece hizmet', '');
@@ -328,6 +333,22 @@
   function ciz(){
     var pk = q('input[name="paket"]:checked').value;
     var paketsiz = pk === 'paketsiz';
+    qa('input[name="paket"]').forEach(function(x){
+      var el = x.parentNode.querySelector('[data-paket-fiyat]'); if (!el) return;
+      var ek = +q('input[name="miktar"]:checked').getAttribute('data-ek');
+      el.textContent = tl(+x.getAttribute('data-fiyat') + ek) + (x.getAttribute('data-donem') === 'tek' ? ' tek seferlik' : ' / ay');
+    });
+    if (!paketsiz) {
+      var sec = q('input[name="paket"]:checked'), taban = +sec.getAttribute('data-fiyat'), tekD = sec.getAttribute('data-donem') === 'tek';
+      qa('input[name="miktar"]').forEach(function(x){
+        var n = +x.value, ek = +x.getAttribute('data-ek'), kart = x.parentNode;
+        kart.querySelector('[data-miktar-fiyat]').textContent = ek ? '+' + tl(ek) + (tekD ? '' : ' / ay') : 'Pakete dahil';
+        kart.querySelector('[data-birim-fiyat]').textContent = 'İçerik başı ' + tl((taban + ek) / (2 * n));
+      });
+      var nn = +q('input[name="miktar"]:checked').value;
+      q('[data-dahil-miktar]').textContent = (tekD ? '' : 'Her ay ') + nn + ' Reels + ' + nn + ' Story';
+      q('[data-dahil-cekim]').textContent = (tekD ? '' : 'Ayda ') + (nn > 8 ? 2 : 1) + ' çekim günü';
+    }
     qa('[data-paketli]').forEach(function(el){ el.hidden = paketsiz; });
     q('[data-yuz-secim]').classList.toggle('tek', paketsiz);
     q('[data-fen-video-alan]').hidden = !q('input[name="fen-video"]').checked;

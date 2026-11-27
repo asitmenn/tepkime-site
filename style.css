@@ -388,3 +388,8 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .paketsiz{grid-template-columns:22px minmax(0,1fr)}
 .kutu.yuvarlak{border-radius:50%}
 .kutu.yuvarlak::after{width:8px;height:8px;border:0;border-radius:50%;background:var(--bg);transform:none}
+/* İçerik sayısı (4 / 8 / 12) */
+.miktar{display:flex;flex-direction:column;gap:10px}
+.miktar-bas{margin:6px 0 0;font-size:15px;font-weight:600}
+.secim-fiyat .birim,.secim-fiyat .miktar-not{display:block;font-size:12px;font-weight:500;color:var(--ikinci);margin-top:2px}
+.secim input:checked+.secim-ic .birim,.secim input:checked+.secim-ic .miktar-not{color:var(--ikinci);font-weight:500}
