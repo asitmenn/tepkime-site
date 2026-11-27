@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Tepkime | İşletmeler için video içerik</title>
-<meta name="description" content="Ayda bir çekim günü, 4 Reels ve 4 story. İşletmenizin videolarını biz çekip kurguluyoruz; fiyat baştan belli.">
+<meta name="description" content="Hikâyesi olan, trende ayak uyduran Reels içerikleri. İşletmenizin videolarını biz çekip kurguluyoruz. Bilgi unutulur, hikâye akılda kalır.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="canonical" href="https://tepkime.com.tr/">
 <meta name="theme-color" content="#141416">
@@ -13,14 +13,14 @@
 <meta property="og:site_name" content="Tepkime">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="Tepkime | İşletmeler için video içerik">
-<meta property="og:description" content="Ayda bir çekim günü, 4 Reels ve 4 story. İşletmenizin videolarını biz çekip kurguluyoruz; fiyat baştan belli.">
+<meta property="og:description" content="Hikâyesi olan, trende ayak uyduran Reels içerikleri. İşletmenizin videolarını biz çekip kurguluyoruz. Bilgi unutulur, hikâye akılda kalır.">
 <meta property="og:url" content="https://tepkime.com.tr/">
 <meta property="og:image" content="https://tepkime.com.tr/static/is/tanitim.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795823173">
+<link rel="stylesheet" href="/style.css?v=1795823958">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -44,7 +44,7 @@
     <div class="hero-metin">
       <span class="ust-baslik">İşletmeler için video içerik ajansı</span>
       <h1>Videolarınızı biz çekelim, siz işinize bakın.</h1>
-      <p class="giris">Ayda bir çekim günü, 4 Reels ve 4 story. Çekimi, kurguyu ve paylaşıma hazırlığı biz yapıyoruz. Fiyat baştan belli, sürpriz yok.</p>
+      <p class="giris">Hikâyesi olan, trende ayak uyduran Reels içerikleri çekiyoruz. Çekimi, kurguyu ve paylaşıma hazırlığı biz yapıyoruz. Unutmayın: bilgi unutulur, hikâye akılda kalır.</p>
       <div class="butonlar">
         <a class="btn btn-ana" href="#hizmet">Hizmetinizi oluşturun</a>
         <a class="btn btn-ince" href="#nasil">Nasıl çalışıyoruz?</a>
@@ -262,21 +262,27 @@
         el.classList.remove('gir', 'gorundu'); el.style.removeProperty('--g'); el.removeEventListener('transitionend', bitti);
       });
     });
-    var say = function(b){
-      var m = /^([\d.,]+)(.*)$/.exec(b.textContent.trim()); if (!m) return;
-      var ham = m[1], ond = (ham.split(',')[1] || '').length, hedef = parseFloat(ham.replace(/\./g, '').replace(',', '.'));
-      var bas = null, sure = 1400;
-      var yaz = function(v){ b.textContent = v.toLocaleString('tr-TR', { minimumFractionDigits: ond, maximumFractionDigits: ond }) + m[2]; };
-      yaz(0);
-      requestAnimationFrame(function adim(z){
-        if (bas === null) bas = z; var p = Math.min(1, (z - bas) / sure), e = 1 - Math.pow(1 - p, 3);
-        yaz(hedef * e); if (p < 1) requestAnimationFrame(adim); else b.textContent = ham + m[2];
-      });
+    // Kurucu rakamları 0'dan başlar; bölüm görününce, belirme bittikten sonra sayaç gibi hedefe çıkar (kullanıcı 2026-11-28).
+    var bicim = function(v, ond){ return v.toLocaleString('tr-TR', { minimumFractionDigits: ond, maximumFractionDigits: ond }); };
+    var sayilar = Array.prototype.slice.call(document.querySelectorAll('.istatistik b')).map(function(b){
+      var son = b.textContent.trim(), m = /^([\d.,]+)(.*)$/.exec(son); if (!m) return null;
+      var o = { b: b, son: son, ek: m[2], ond: (m[1].split(',')[1] || '').length, hedef: parseFloat(m[1].replace(/\./g, '').replace(',', '.')) };
+      b.textContent = bicim(0, o.ond) + o.ek; return o;
+    }).filter(Boolean);
+    var say = function(b, gecikme){
+      var o = sayilar.filter(function(x){ return x.b === b; })[0]; if (!o) return;
+      setTimeout(function(){
+        var bas = null, sure = 2200;
+        requestAnimationFrame(function adim(z){
+          if (bas === null) bas = z; var p = Math.min(1, (z - bas) / sure), e = 1 - Math.pow(1 - p, 3);
+          b.textContent = bicim(o.hedef * e, o.ond) + o.ek; if (p < 1) requestAnimationFrame(adim); else b.textContent = o.son;
+        });
+      }, gecikme);
     };
     var gio = new IntersectionObserver(function(es){ es.forEach(function(e){
       if (!e.isIntersecting) return;
       e.target.classList.add('gorundu'); gio.unobserve(e.target);
-      var b = e.target.matches('.istatistik > div') && e.target.querySelector('b'); if (b) say(b);
+      var b = e.target.matches('.istatistik > div') && e.target.querySelector('b'); if (b) say(b, 500 + (parseInt(e.target.style.getPropertyValue('--g'), 10) || 0));
     }); }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
     gel.forEach(function(el){ gio.observe(el); });
   }
