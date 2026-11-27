@@ -373,3 +373,6 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .alt-bar-wa{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%}
 @media (max-width:720px){.alt-bar{display:flex}}
 .butonlar.ortala{justify-content:center}
+.iletisim a{color:var(--yazi);text-decoration:underline;text-underline-offset:3px}
+.alt-ilet a{color:var(--ikinci);text-decoration:none}
+.alt-ilet a:hover{color:var(--yazi)}
