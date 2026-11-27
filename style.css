@@ -369,3 +369,6 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
   .ek-ayar{justify-content:flex-start;padding-left:36px}
 }
 .fen-bizim{border-color:var(--ikinci)}
+.bolum-cta{margin-top:32px}
+.alt-bar-wa{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%}
+@media (max-width:720px){.alt-bar{display:flex}}
