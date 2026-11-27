@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795822935">
+<link rel="stylesheet" href="/style.css?v=1795823173">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -245,6 +245,41 @@
 <script>
 (function(){
   var az = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- Canlı sayfa (kullanıcı 2026-11-28): kaydırdıkça beliren bölümler + sayarak gelen rakamlar.
+     Yalnız opacity/transform (GPU), her öğe bir kez izlenir, iş bitince sınıf silinir; "hareketi azalt" açıksa hiç çalışmaz. */
+  if (!az && 'IntersectionObserver' in window) {
+    var gel = Array.prototype.slice.call(document.querySelectorAll(
+      '.hero-metin > *, .vizor, .bolum-bas, .adimlar li, .farklar > div, .kurucu-in > img, .kurucu-metin > *, ' +
+      '.istatistik > div, .sss details, .adimlar-form > .adim, .son-in > *, .alt-in > *'));
+    document.documentElement.classList.add('hareket');
+    var sira = new Map();
+    gel.forEach(function(el){
+      var ana = el.parentNode, n = sira.get(ana) || 0; sira.set(ana, n + 1);
+      el.style.setProperty('--g', Math.min(n, 6) * 80 + 'ms'); el.classList.add('gir');
+      el.addEventListener('transitionend', function bitti(ev){
+        if (ev.target !== el || ev.propertyName !== 'opacity') return;
+        el.classList.remove('gir', 'gorundu'); el.style.removeProperty('--g'); el.removeEventListener('transitionend', bitti);
+      });
+    });
+    var say = function(b){
+      var m = /^([\d.,]+)(.*)$/.exec(b.textContent.trim()); if (!m) return;
+      var ham = m[1], ond = (ham.split(',')[1] || '').length, hedef = parseFloat(ham.replace(/\./g, '').replace(',', '.'));
+      var bas = null, sure = 1400;
+      var yaz = function(v){ b.textContent = v.toLocaleString('tr-TR', { minimumFractionDigits: ond, maximumFractionDigits: ond }) + m[2]; };
+      yaz(0);
+      requestAnimationFrame(function adim(z){
+        if (bas === null) bas = z; var p = Math.min(1, (z - bas) / sure), e = 1 - Math.pow(1 - p, 3);
+        yaz(hedef * e); if (p < 1) requestAnimationFrame(adim); else b.textContent = ham + m[2];
+      });
+    };
+    var gio = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add('gorundu'); gio.unobserve(e.target);
+      var b = e.target.matches('.istatistik > div') && e.target.querySelector('b'); if (b) say(b);
+    }); }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+    gel.forEach(function(el){ gio.observe(el); });
+  }
   var vids = document.querySelectorAll('video[data-oto]');
   // Veri tasarrufu açık ya da 2G hızındaysa video kendiliğinden inmez: poster görünür, isteyen dokunup oynatır.
   var bag = navigator.connection || {}, yavas = !!bag.saveData || /(^|-)2g$/.test(bag.effectiveType || '');

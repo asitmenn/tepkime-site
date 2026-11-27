@@ -398,3 +398,14 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .kurucu-soz p{margin:0;font-size:18px;line-height:1.5;color:var(--yazi)}
 .kurucu-soz strong{font-weight:700;text-transform:uppercase;letter-spacing:.04em}
 .kurucu-soz cite{font-style:normal;font-size:13px;color:var(--ikinci)}
+/* ---- Canlı sayfa: kaydırınca belirme + üzerine gelince büyüyen rakamlar ---- */
+.hareket .gir{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--g,0ms),transform .7s cubic-bezier(.2,.7,.2,1) var(--g,0ms)}
+.hareket .gir.gorundu{opacity:1;transform:none}
+.istatistik b,.secim-fiyat,.fen-fiyat,.ek-fiyat,dl.ozet-toplam dd{display:inline-block;transform-origin:left center;transition:transform .25s cubic-bezier(.2,.7,.2,1),color .25s}
+dl.ozet-toplam dd{transform-origin:right center}
+@media (hover:hover){
+  .istatistik div:hover b{transform:scale(1.16);color:var(--rec-yazi)}
+  .secim:hover .secim-fiyat,.fen:hover .fen-fiyat,.ek-satir:hover .ek-fiyat,.ek-kontrol:hover .ek-fiyat{transform:scale(1.1)}
+  dl.ozet-toplam dd:hover{transform:scale(1.1)}
+}
+@media (prefers-reduced-motion:reduce){.istatistik b,.secim-fiyat,.fen-fiyat,.ek-fiyat,dl.ozet-toplam dd{transition:none}}
