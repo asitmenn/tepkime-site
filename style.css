@@ -243,7 +243,7 @@ fieldset.fiyatlar{border:0;margin:0;padding:0;min-width:0}
   .ust nav{display:none}
   .ust-cta{display:none}
   .alt-bar:not([hidden]){display:flex}
-  body{padding-bottom:76px}
+  body{padding-bottom:96px}
   .hero{padding-block:44px 64px}
   .bolum{padding-block:64px}
   .isler{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
@@ -372,3 +372,4 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .bolum-cta{margin-top:32px}
 .alt-bar-wa{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%}
 @media (max-width:720px){.alt-bar{display:flex}}
+.butonlar.ortala{justify-content:center}
