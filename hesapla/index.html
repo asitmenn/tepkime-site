@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795834925">
+<link rel="stylesheet" href="/style.css?v=1795835177">
 </head>
 <body data-wa="905551890064" class="hesapla">
 <header class="ust">
@@ -35,23 +35,26 @@
           <ul class="dahil"><li>Her ay 4 Reels + 4 Story</li><li>Ayda 1 çekim günü</li><li>Çekim ve kurgu</li><li>İçerikler 3 iş günü içinde onayınızda</li><li>Her içerik için 1 revize</li></ul>
           <label class="ek-satir paylasim paketsiz"><input type="radio" name="paket" value="paketsiz" data-ad="Paketsiz, sadece hizmet" data-fiyat="0" data-ay="0">
             <span class="kutu yuvarlak" aria-hidden="true"></span><span class="ek-ad"><b>Paketsiz, sadece hizmet</b><span>Paket almadan influencer ve ek hizmetleri seçin</span></span></label>
-          <div class="secimler iki" data-yuz>
-            <label class="secim"><input type="radio" name="yuz" value="kendi" checked>
-              <span class="secim-ic"><span class="secim-ust"><b>Videolarda ben ya da çalışanım</b></span><span class="secim-fiyat">Pakete dahil</span></span></label>
-            <label class="secim"><input type="radio" name="yuz" value="ekip">
-              <span class="secim-ic"><span class="secim-ust"><b>Videolarda Tepkime ekibinden biri</b></span><span class="secim-fiyat">+5.000 ₺ / ay</span></span></label>
-          </div>
-          <p class="ipucu ipucu-ust" data-yuz-not hidden>4 paket videosunun hepsinde influencer var.</p>
         </fieldset>
 
         <fieldset class="adim" data-adim-video>
-          <legend><span class="no"></span>Paket videolarında influencer <span class="istege">(isteğe bağlı)</span></legend>
+          <legend><span class="no"></span>Videolarda kim olsun?</legend>
+          <div class="secimler">
+            <label class="secim"><input type="radio" name="yuz" value="kendi" checked>
+              <span class="secim-ic"><span class="secim-ust"><b>Ben ya da çalışanım</b></span><span class="secim-fiyat">Pakete dahil</span></span></label>
+            <label class="secim"><input type="radio" name="yuz" value="ekip">
+              <span class="secim-ic"><span class="secim-ust"><b>Tepkime ekibinden biri</b></span><span class="secim-fiyat">+5.000 ₺ / ay</span></span></label>
+            <label class="secim"><input type="radio" name="yuz" value="influencer">
+              <span class="secim-ic"><span class="secim-ust"><b>Influencer</b><em>+ story hediye</em></span><span class="secim-fiyat">20.000 ₺’den</span></span></label>
+          </div>
+          <div class="fen-acilir" data-inf-video-alan hidden>
           <div class="video-hak"><b>Videoda influencer: en fazla 4 (ayda 4 Reels). 4 influencer seçince videolarda %10 indirim.</b><span data-video-sayac>0 / 4 seçildi</span></div>
           <div class="inf-liste"><div class="inf-satir"><span class="inf-ad"><b>10–50 B takipçi</b><span>20.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="10–50 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mikro-video" aria-label="10–50 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>50–250 B takipçi</b><span>35.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="50–250 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="orta-video" aria-label="50–250 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>250 B – 1 Mn takipçi</b><span>60.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="buyuk-video" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>1 Mn+ takipçi</b><span>120.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="1 Mn+ adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mega-video" aria-label="1 Mn+ adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div></div>
           <div class="ek-liste">
             <label class="ek-satir" data-paylasim-satir><input type="checkbox" name="paylasim" value="1"><span class="kutu" aria-hidden="true"></span>
               <span class="ek-ad"><b>Videolar influencer'ın hesabında da yayınlansın</b><span>Videoda yer alan her influencer için</span></span>
               <span class="ek-fiyat">+20.000 ₺ / influencer</span></label>
+          </div>
           </div>
         </fieldset>
 
@@ -108,13 +111,7 @@
   function tl(n){ return Math.round(n).toLocaleString('tr-TR') + ' ₺'; }
   function sayi(k){ var x = q('[data-sayi="' + k + '"]'), v = parseInt(x.value, 10), mx = +x.max; if (!(v >= 0)) v = 0; if (v > mx) v = mx; return v; }
   function isaret(n){ var x = q('input[name="' + n + '"]'); return x && x.checked; }
-  function ek(n){ return n + ({1: '’i', 2: '’si', 3: '’ü', 4: '’ü'}[n] || ''); }
-  function videoDagilim(v){
-    var kim = q('input[name="yuz"]:checked').value === 'ekip' ? 'Tepkime ekibinden sunucu' : 'siz ya da çalışanınız', M = F.videoMax;
-    if (!v) return 'Videolarda ' + kim;
-    if (v >= M) return M + ' videonun ' + ek(M) + ' influencer';
-    return M + ' videonun ' + ek(v) + ' influencer, ' + ek(M - v) + ' ' + kim;
-  }
+  function infVideo(){ return q('input[name="paket"]:checked').value !== 'paketsiz' && q('input[name="yuz"]:checked').value === 'influencer'; }
   var ISLER = { video: 'videoda influencer', story: 'story paylaşımı', davet: 'açılış / özel gün daveti' };
 
   function durum(){
@@ -125,17 +122,17 @@
       s.ay = +pk.getAttribute('data-ay'); s.aylik += +pk.getAttribute('data-fiyat');
       ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(+pk.getAttribute('data-fiyat')) + ' / ay');
       // "4 videonun 3'ü influencer, 1'i siz" gibi dağılım (kullanıcı 2026-11-28)
-      var vSay = Object.keys(F.inf).reduce(function(t, g){ return t + sayi(g + '-video'); }, 0);
-      var ekipMi = q('input[name="yuz"]:checked').value === 'ekip' && vSay < F.videoMax;
-      if (ekipMi) s.aylik += F.ekip;
-      ekle(videoDagilim(vSay), vSay >= F.videoMax ? '' : ekipMi ? '+' + tl(F.ekip) + ' / ay' : 'Dahil');
+      var yz = q('input[name="yuz"]:checked').value;
+      if (yz === 'ekip') { s.aylik += F.ekip; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(F.ekip) + ' / ay'); }
+      else if (yz === 'kendi') ekle('Videolarda siz ya da çalışanınız', 'Dahil');
+      else if (!Object.keys(F.inf).some(function(g){ return sayi(g + '-video') > 0; })) ekle('Videolarda influencer (seçim yapın)', '');
     } else ekle('Paketsiz, sadece hizmet', '');
     // Videoda influencer en fazla 4; 4'ünde videolara %10. Story + davette 5'te %10, 10'da %20 (kullanıcı 2026-11-28).
     var vTaban = 0, dTaban = 0, kisi = 0, video = 0, davet = 0;
     ['video', 'story', 'davet'].forEach(function(k){  // önce paket videoları, sonra story, sonra davet
       Object.keys(F.inf).forEach(function(g){
         var n = sayi(g + '-' + k); if (!n) return;
-        if (k === 'video' && pk.value === 'paketsiz') return;  // videoda influencer paket içeriği
+        if (k === 'video' && !infVideo()) return;  // videoda influencer: paketli ve "Influencer" seçiliyse
         var t = n * F.inf[g][k];
         if (k === 'video') { video += n; vTaban += t; } else { kisi += n; dTaban += t; }
         if (k === 'davet') davet += n;
@@ -170,10 +167,10 @@
   }
   function ciz(){
     var paketsiz = q('input[name="paket"]:checked').value === 'paketsiz';
-    q('[data-yuz]').hidden = paketsiz;
     q('[data-adim-video]').hidden = paketsiz;
+    q('[data-inf-video-alan]').hidden = !infVideo();
     var video = 0, davet = 0;
-    Object.keys(F.inf).forEach(function(g){ video += paketsiz ? 0 : sayi(g + '-video'); davet += sayi(g + '-davet'); });
+    Object.keys(F.inf).forEach(function(g){ video += infVideo() ? sayi(g + '-video') : 0; davet += sayi(g + '-davet'); });
     q('[data-paylasim-satir]').classList.toggle('pasif', !video);
     q('[data-davet-alan]').hidden = !davet;
     // 4 video influencer dolunca: + düğmeleri kapanır, hiç seçilmemiş aralıklar soluklaşır
@@ -181,10 +178,6 @@
     q('[data-video-sayac]').textContent = video + ' / ' + F.videoMax + ' seçildi' + (dolu ? ' · %' + F.videoIndirim + ' indirim' : '');
     q('.video-hak').classList.toggle('tamam', dolu);
     // 4 videonun hepsinde influencer varsa "ben ya da çalışanım" ve "Tepkime ekibi" kapanır (kullanıcı 2026-11-28)
-    qa('input[name="yuz"]').forEach(function(r){ r.disabled = dolu; r.closest('label').classList.toggle('kapali', dolu); });
-    if (dolu) q('input[name="yuz"][value="kendi"]').checked = true;
-    var vn = Object.keys(F.inf).reduce(function(t, g){ return t + sayi(g + '-video'); }, 0), yn = q('[data-yuz-not]');
-    yn.hidden = paketsiz || !vn; yn.textContent = videoDagilim(vn) + '.';
     Object.keys(F.inf).forEach(function(g){
       var inp = q('[data-sayi="' + g + '-video"]'), satir = inp.closest('.inf-satir');
       inp.parentNode.querySelector('[data-art="1"]').disabled = dolu;
