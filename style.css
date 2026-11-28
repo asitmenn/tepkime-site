@@ -550,3 +550,37 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .imza{margin:0 0 6px;font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:clamp(38px,5vw,54px);line-height:1.1;font-weight:400;background:linear-gradient(100deg,#B8860B 0%,#FFD86B 30%,#FFF1B8 45%,#E9B640 60%,#B8860B 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:altin-parla 6s ease-in-out infinite;padding-right:8px}
 @keyframes altin-parla{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 @media (prefers-reduced-motion:reduce){.imza{animation:none}}
+
+/* Telefonda alt çubuk fiyatı (kullanıcı 2026-11-28): aylık + tek seferlik, değişince kısaca parlar */
+.alt-fiyat{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+.alt-fiyat b{display:inline-block;font-size:17px;font-weight:800;color:var(--yazi);transform-origin:left center;white-space:nowrap}
+.alt-fiyat small{font-size:12.5px;color:var(--ikinci);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.alt-fiyat.degisti b{animation:fiyat-vur .6s ease-out}
+.alt-fiyat.degisti small{animation:fiyat-ek .6s ease-out}
+@keyframes fiyat-vur{0%{transform:scale(1.14);color:#25D366}100%{transform:none;color:var(--yazi)}}
+@keyframes fiyat-ek{0%{color:#25D366}100%{color:var(--ikinci)}}
+@media (prefers-reduced-motion:reduce){.alt-fiyat.degisti b,.alt-fiyat.degisti small{animation:none}}
+
+/* Telefonda üst menü (kullanıcı 2026-11-28) */
+.menu-dugme{display:none;width:44px;height:44px;flex:0 0 auto;border-radius:12px;border:1px solid var(--cizgi2);background:var(--kart);cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0}
+.menu-dugme span{display:block;width:18px;height:2px;border-radius:2px;background:var(--yazi);transition:transform .2s,opacity .2s}
+.menu-dugme[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-dugme[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-dugme[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.ust .mobil-menu{display:flex;gap:0;font-size:inherit}
+.mobil-menu{position:absolute;left:0;right:0;top:100%;display:flex;flex-direction:column;background:#18181B;border-bottom:1px solid var(--cizgi2);box-shadow:0 18px 40px rgba(0,0,0,.45);padding:6px max(20px,env(safe-area-inset-right,0px)) 14px max(20px,env(safe-area-inset-left,0px));animation:menu-in .18s ease-out}
+.mobil-menu a{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-size:17px;font-weight:600;text-decoration:none;color:var(--yazi);border-bottom:1px solid var(--cizgi)}
+.mobil-menu a:last-child{border-bottom:0}
+.mobil-menu a span{color:var(--ikinci);font-size:22px;line-height:1}
+.mobil-menu a[aria-current="page"]{color:#FFD86B}
+@keyframes menu-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mobil-menu{animation:none}.menu-dugme span{transition:none}}
+@media (max-width:720px){
+  .menu-dugme{display:flex}
+  .ust-sag{gap:8px}
+}
+@media (max-width:380px){
+  .kampanya-link{padding:0 12px;font-size:13px;gap:5px}
+  .logo{font-size:18px}
+}
+@media (min-width:721px){.mobil-menu{display:none!important}}
