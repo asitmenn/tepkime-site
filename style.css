@@ -405,3 +405,11 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .istatistik b{display:inline-block;transform-origin:left center;transition:transform .25s cubic-bezier(.2,.7,.2,1),color .25s}
 @media (hover:hover){.istatistik div:hover b{transform:scale(1.16);color:var(--rec-yazi)}}
 @media (prefers-reduced-motion:reduce){.istatistik b{transition:none}}
+/* Video kabı + oynat düğmesi (otomatik oynatma engellenince) */
+.vid-kap{position:relative}
+.vizor .vid-kap{position:absolute;inset:0}
+.vid-kap video{display:block}
+.oynat{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:rgba(20,20,22,.62);display:grid;place-items:center;cursor:pointer;z-index:3;padding:0;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s,transform .2s}
+.oynat::before{content:"";border-style:solid;border-width:14px 0 14px 23px;border-color:transparent transparent transparent #fff;margin-left:6px}
+.oynat:hover{background:var(--rec);transform:translate(-50%,-50%) scale(1.06)}
+.oynat:focus-visible{outline:2px solid var(--rec-yazi);outline-offset:3px}
