@@ -486,3 +486,10 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .alt-grup-bas{font-size:15px}
 .alt-grup-not{font-size:13px;color:var(--ikinci);margin-bottom:4px}
 .secim.kapali{opacity:.35;pointer-events:none}
+/* Ek hizmetler kutusu farklı renk: pakete dahil olmadığı bir bakışta anlaşılsın (kullanıcı 2026-11-28) */
+.adim.ek-adim{background:#152031;border-color:#2C4466}
+.adim.ek-adim>legend .no{background:#1F3252;border-color:#3D5F91}
+.paket-disi{display:inline-flex;align-items:center;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#9CC0FF;background:#1F3252;border:1px solid #3D5F91;border-radius:999px;padding:3px 10px}
+.adim.ek-adim .ek-satir{border-top-color:#2C4466}
+.adim.ek-adim .ek-liste .ek-satir:last-child{border-bottom-color:#2C4466}
+.adim.ek-adim .inf-liste{border-color:#2C4466}
