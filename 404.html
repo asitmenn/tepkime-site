@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795835567">
+<link rel="stylesheet" href="/style.css?v=1795835700">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -116,60 +116,63 @@
   <div class="kap">
     <div class="bolum-bas">
       <h2 id="hizmet-h">Hizmetinizi oluşturun</h2>
-      <p>Seçin, tutarı anında görün, özetinizi WhatsApp'tan bize gönderin. Ödeme, anlaştıktan sonra çekim günü yapılır.</p>
+      <p>Paketinizi, videolarda kimin olacağını ve ek hizmetleri seçin; tutar anında hesaplansın. Seçimlerinizi WhatsApp'tan bize gönderin, sözleşmeyi hazırlayalım.</p>
     </div>
     <div class="olustur">
       <div class="adimlar-form">
         <fieldset class="adim">
           <legend><span class="no"></span>Paket</legend>
-          <div class="secimler iki"><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="60000" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat">60.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="48000"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat">48.000 ₺ / ay</span></span></label></div>
+          <div class="secimler iki"><label class="secim"><input type="radio" name="paket" value="paket-3" data-ad="3 aylık anlaşma" data-fiyat="60000" data-ay="3" checked><span class="secim-ic"><span class="secim-ust"><b>3 aylık anlaşma</b></span><span class="secim-fiyat">60.000 ₺ / ay</span></span></label><label class="secim"><input type="radio" name="paket" value="paket-12" data-ad="12 aylık anlaşma" data-fiyat="48000" data-ay="12"><span class="secim-ic"><span class="secim-ust"><b>12 aylık anlaşma</b><em>En avantajlı</em></span><span class="secim-fiyat">48.000 ₺ / ay</span></span></label></div>
           <ul class="dahil"><li>Her ay 4 Reels + 4 Story</li><li>Ayda 1 çekim günü</li><li>Çekim ve kurgu</li><li>İçerikler 3 iş günü içinde onayınızda</li><li>Her içerik için 1 revize</li></ul>
-          <label class="ek-satir paylasim paketsiz"><input type="radio" name="paket" value="paketsiz" data-ad="Paketsiz, sadece hizmet" data-fiyat="0">
+          <label class="ek-satir paylasim paketsiz"><input type="radio" name="paket" value="paketsiz" data-ad="Paketsiz, sadece hizmet" data-fiyat="0" data-ay="0">
             <span class="kutu yuvarlak" aria-hidden="true"></span><span class="ek-ad"><b>Paketsiz, sadece hizmet</b><span>Paket almadan influencer ve ek hizmetleri seçin</span></span></label>
         </fieldset>
 
-        <fieldset class="adim">
-          <legend><span class="no"></span><span data-yuz-baslik>Videolarda kim olsun?</span></legend>
-          <div class="secimler" data-yuz-secim>
-            <label class="secim" data-paketli><input type="radio" name="yuz" value="kendi" checked>
+        <fieldset class="adim" data-adim-video>
+          <legend><span class="no"></span>Videolarda kim olsun?</legend>
+          <div class="secimler">
+            <label class="secim"><input type="radio" name="yuz" value="kendi" checked>
               <span class="secim-ic"><span class="secim-ust"><b>Ben ya da çalışanım</b></span><span class="secim-fiyat">Pakete dahil</span></span></label>
-            <label class="secim" data-paketli><input type="radio" name="yuz" value="ekip">
+            <label class="secim"><input type="radio" name="yuz" value="ekip">
               <span class="secim-ic"><span class="secim-ust"><b>Tepkime ekibinden biri</b></span><span class="secim-fiyat">+6.000 ₺ / ay</span></span></label>
             <label class="secim"><input type="radio" name="yuz" value="influencer">
-              <span class="secim-ic"><span class="secim-ust"><b>Influencer</b><em>+ story hediye</em></span><span class="secim-fiyat">24.000 ₺’den başlayan</span></span></label>
+              <span class="secim-ic"><span class="secim-ust"><b>Influencer</b><em>+ story hediye</em></span><span class="secim-fiyat">24.000 ₺’den</span></span></label>
           </div>
-          <div class="fen-acilir" data-inf-video hidden>
-            <label class="ek-satir paylasim"><input type="checkbox" name="inf-paylasim" value="1"><span class="kutu" aria-hidden="true"></span>
-              <span class="ek-ad"><b>Video influencer'ın hesabında da yayınlansın</b><span>Video, influencer'ın kendi hesabında da paylaşılır</span></span>
-              <span class="ek-fiyat">+24.000 ₺</span></label>
-            <p class="ipucu ipucu-ust">Ayda en fazla 4 videoda influencer olabilir; 4'ünde %10 indirim. Fiyat başlangıç fiyatıdır, size özel teklifi WhatsApp'tan gönderiyoruz.</p>
+          <div class="fen-acilir" data-inf-video-alan hidden>
+          <div class="video-hak"><b>Videoda influencer: en fazla 4 (ayda 4 Reels). 4 influencer seçince videolarda %10 indirim.</b><span data-video-sayac>0 / 4 seçildi</span></div>
+          <div class="inf-liste"><div class="inf-satir"><span class="inf-ad"><b>10–50 B takipçi</b><span>24.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="10–50 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mikro-video" aria-label="10–50 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>50–250 B takipçi</b><span>42.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="50–250 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="orta-video" aria-label="50–250 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>250 B – 1 Mn takipçi</b><span>75.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="buyuk-video" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>1 Mn+ takipçi</b><span>145.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="1 Mn+ adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mega-video" aria-label="1 Mn+ adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div></div>
+          <div class="ek-liste">
+            <label class="ek-satir" data-paylasim-satir><input type="checkbox" name="paylasim" value="1"><span class="kutu" aria-hidden="true"></span>
+              <span class="ek-ad"><b>Videolar influencer'ın hesabında da yayınlansın</b><span>Videoda yer alan her influencer için</span></span>
+              <span class="ek-fiyat">+24.000 ₺ / influencer</span></label>
+          </div>
           </div>
         </fieldset>
 
         <fieldset class="adim ek-adim">
           <legend><span class="no"></span>Ek hizmetler <span class="paket-disi">Paket dışı</span> <span class="istege">(isteğe bağlı)</span></legend>
+          <div class="alt-grup"><b class="alt-grup-bas">Influencer story paylaşımı</b><span class="alt-grup-not">Influencer'ın hesabında tek seferlik reklam story'si</span>
+            <div class="inf-liste"><div class="inf-satir"><span class="inf-ad"><b>10–50 B takipçi</b><span>6.000 ₺ / influencer</span></span><div class="adet" role="group" aria-label="10–50 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mikro-story" aria-label="10–50 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>50–250 B takipçi</b><span>12.000 ₺ / influencer</span></span><div class="adet" role="group" aria-label="50–250 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="orta-story" aria-label="50–250 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>250 B – 1 Mn takipçi</b><span>24.000 ₺ / influencer</span></span><div class="adet" role="group" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="buyuk-story" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>1 Mn+ takipçi</b><span>48.000 ₺ / influencer</span></span><div class="adet" role="group" aria-label="1 Mn+ adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mega-story" aria-label="1 Mn+ adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div></div></div>
+          <div class="alt-grup"><b class="alt-grup-bas">Açılış / özel gün daveti</b><span class="alt-grup-not">Influencer açılışınıza ya da etkinliğinize gelir, oradan paylaşır</span>
+            <div class="inf-liste"><div class="inf-satir"><span class="inf-ad"><b>10–50 B takipçi</b><span>18.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="10–50 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mikro-davet" aria-label="10–50 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>50–250 B takipçi</b><span>30.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="50–250 B adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="orta-davet" aria-label="50–250 B adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>250 B – 1 Mn takipçi</b><span>42.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="buyuk-davet" aria-label="250 B – 1 Mn adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div><div class="inf-satir"><span class="inf-ad"><b>1 Mn+ takipçi</b><span>85.000 ₺ / influencer · 1 story hediye</span></span><div class="adet" role="group" aria-label="1 Mn+ adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="50" value="0" inputmode="numeric" data-sayi="mega-davet" aria-label="1 Mn+ adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div></div>
+            <div class="davet-alan" data-davet-alan hidden>
+              <div class="alan fen-tarih"><label for="etkinlik-tarih">Etkinlik tarihi <span class="istege">(isteğe bağlı)</span></label>
+                <input id="etkinlik-tarih" type="date"></div>
+              <label class="ek-satir"><input type="checkbox" name="izmir-disi" value="1"><span class="kutu" aria-hidden="true"></span>
+                <span class="ek-ad"><b>Etkinlik İzmir dışında</b><span>Yol ve konaklama ayrıca hesaplanır</span></span></label>
+            </div></div>
+          <p class="ipucu ipucu-ust">Story ve davette toplu indirim: 5 influencer&#x27;da %10, 10 influencer&#x27;da %20.</p>
           <div class="ek-liste">
-            <label class="ek-satir"><input type="checkbox" name="inf" value="story" data-ad="Influencer story paylaşımı" data-min="6000"><span class="kutu" aria-hidden="true"></span><span class="ek-ad"><b>Influencer story paylaşımı</b><span>Influencer&#x27;ın hesabında tek seferlik reklam story&#x27;si</span></span><span class="ek-fiyat">6.000 ₺’den</span></label><label class="ek-satir"><input type="checkbox" name="inf" value="davet" data-ad="Açılış / özel gün daveti" data-min="18000"><span class="kutu" aria-hidden="true"></span><span class="ek-ad"><b>Açılış / özel gün daveti</b><span>Influencer açılışınıza ya da etkinliğinize gelir, oradan paylaşır · 1 story hediye</span></span><span class="ek-fiyat">18.000 ₺’den</span></label>
-            <div class="fen-acilir" data-davet-tarih hidden><div class="alan fen-tarih"><label for="etkinlik-tarih">Etkinlik tarihi <span class="istege">(isteğe bağlı)</span></label>
-              <input id="etkinlik-tarih" type="date"></div></div>
-            <label class="ek-satir"><input type="checkbox" name="ek" value="meta" data-ad="Meta reklam yönetimi"><span class="kutu" aria-hidden="true"></span>
-              <span class="ek-ad"><b>Meta reklam yönetimi</b><span>Instagram ve Facebook reklamlarınızı kurup yönetiyoruz. Reklam harcaması Meta'ya ayrıca ödenir.</span></span>
+            <label class="ek-satir"><input type="checkbox" name="meta" value="1"><span class="kutu" aria-hidden="true"></span>
+              <span class="ek-ad"><b>Meta reklam yönetimi</b><span>Reklam harcaması Meta'ya ayrıca ödenir</span></span>
               <span class="ek-fiyat">12.000 ₺ / ay</span></label>
-            <div class="ek-satir ek-kontrol">
-              <label class="ek-sec"><input type="checkbox" name="ek" value="grafik" data-ad="Grafik tasarım"><span class="kutu" aria-hidden="true"></span>
-                <span class="ek-ad"><b>Grafik tasarım</b><span>Menü, afiş, story ve kampanya görseli. Adet başı 1.000 ₺.</span></span></label>
-              <div class="ek-ayar"><div class="adet-kap"><span class="adet-bas" aria-hidden="true">Adet</span><div class="adet" role="group" aria-label="Aylık tasarım adedi">
-                  <button type="button" data-adet="-1" aria-label="Bir azalt">−</button>
-                  <input id="grafik-adet" type="number" min="1" max="60" value="10" inputmode="numeric" aria-label="Aylık tasarım adedi" data-grafik-adet>
-                  <button type="button" data-adet="1" aria-label="Bir artır">+</button></div></div>
-                <span class="ek-fiyat" data-grafik-ucret></span></div>
-            </div>
-            <label class="ek-satir"><input type="checkbox" name="ek" value="web" data-ad="Markanıza özel web sitesi"><span class="kutu" aria-hidden="true"></span>
+            <div class="ek-satir ek-kontrol"><span class="ek-ad"><b>Grafik tasarım</b><span>Menü, afiş, story, kampanya görseli · adet başı 1.000 ₺ / ay</span></span>
+              <div class="ek-ayar"><div class="adet-kap"><span class="adet-bas" aria-hidden="true">Adet</span><div class="adet" role="group" aria-label="Aylık grafik tasarım adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="60" value="0" inputmode="numeric" data-sayi="grafik" aria-label="Aylık grafik tasarım adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div></div></div>
+            <label class="ek-satir"><input type="checkbox" name="web" value="1"><span class="kutu" aria-hidden="true"></span>
               <span class="ek-ad"><b>Markanıza özel web sitesi</b><span>Hızlı, sade, telefonda iyi görünen site</span></span>
               <span class="ek-fiyat">48.000 ₺ tek seferlik</span></label>
-            <label class="ek-satir"><input type="checkbox" name="ek" value="tur" data-ad="Emlak projelerine 360° sanal tur"><span class="kutu" aria-hidden="true"></span>
-              <span class="ek-ad"><b>Emlak projelerine 360° sanal tur</b><span>Projenizi gezilebilir sanal tura çeviririz</span></span>
-              <span class="ek-fiyat">24.000 ₺ / proje</span></label>
+            <div class="ek-satir ek-kontrol"><span class="ek-ad"><b>Emlak projelerine 360° sanal tur</b><span>Proje başı 24.000 ₺</span></span>
+              <div class="ek-ayar"><div class="adet-kap"><span class="adet-bas" aria-hidden="true">Proje</span><div class="adet" role="group" aria-label="360° tur proje adedi"><button type="button" data-art="-1" aria-label="Bir azalt">−</button><input type="number" min="0" max="20" value="0" inputmode="numeric" data-sayi="tur" aria-label="360° tur proje adedi"><button type="button" data-art="1" aria-label="Bir artır">+</button></div></div></div></div>
           </div>
         </fieldset>
       </div>
@@ -178,13 +181,11 @@
         <h3 id="ozet-h">Seçimleriniz</h3>
         <ul class="ozet-liste" data-ozet></ul>
         <dl class="ozet-toplam" data-toplam></dl>
-        <p class="ozet-not teklif-not" data-teklif-not hidden>Influencer fiyatları başlangıç fiyatıdır; kesin teklifi WhatsApp'tan gönderiyoruz.</p>
+        <p class="ozet-not hediye-not" data-hediye hidden></p>
         <div class="alan"><label for="isletme">İşletmenizin adı <span class="istege">(isteğe bağlı)</span></label>
           <input id="isletme" type="text" autocomplete="organization" placeholder="Bornova Kahve"></div>
-        <div class="alan"><label for="sehir">Şehir <span class="istege">(isteğe bağlı)</span></label>
-          <input id="sehir" type="text" autocomplete="address-level2" placeholder="İzmir"></div>
-        <button type="button" class="btn btn-wa btn-genis" data-wa-git><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.9-.4 1.6c-3.6.4-7.9-3.9-7.5-7.5l1.6-.4.9 1.8L9 9.5z"/></svg><span>WhatsApp&#x27;tan iletişime geç</span></button>
-        <p class="ozet-not">Seçimleriniz WhatsApp'ta hazır mesaj olarak açılır; göndermeden önce düzenleyebilirsiniz. Fiyatlara KDV dahildir.</p>
+        <button type="button" class="btn btn-wa btn-genis" data-wa-git><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.9-.4 1.6c-3.6.4-7.9-3.9-7.5-7.5l1.6-.4.9 1.8L9 9.5z"/></svg><span>WhatsApp&#x27;tan gönder</span></button>
+        <p class="ozet-not">Fiyatlara KDV dahildir. Ödeme, anlaştıktan sonra çekim günü yapılır.</p>
       </aside>
     </div>
   </div>
@@ -315,126 +316,133 @@
       tc.textContent = '00:00:' + p(s) + ':' + p(f); }, 100);
   }
 
-  /* ---- Hizmet oluşturma ---- */
-  var EKIP = 6000, INF_VIDEO = 24000, INF_PAYLASIM = 24000, META = 12000, GRAFIK = 1000, WEB = 48000, TUR = 24000;
-  function tl(n){ return Math.round(n).toLocaleString('tr-TR') + ' ₺'; }
+})();
+</script>
+<script>
+
+(function(){
+  var F = {"inf": {"mikro": {"ad": "10–50 B", "video": 24000, "story": 6000, "davet": 18000}, "orta": {"ad": "50–250 B", "video": 42000, "story": 12000, "davet": 30000}, "buyuk": {"ad": "250 B – 1 Mn", "video": 75000, "story": 24000, "davet": 42000}, "mega": {"ad": "1 Mn+", "video": 145000, "story": 48000, "davet": 85000}}, "paylasim": 24000, "indirim": [[10, 20], [5, 10]], "videoMax": 4, "videoIndirim": 10, "ekip": 6000, "meta": 12000, "grafik": 1000, "web": 48000, "tur": 24000};
   function q(s){ return document.querySelector(s); }
   function qa(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
-  var ozet = q('[data-ozet]'), toplam = q('[data-toplam]');
-  var altBar = q('[data-alt-bar]'), altMetin = q('[data-alt-bar-metin]'), bildirim = q('[data-bildirim]');
-  function isaretli(v){ return q('input[name="ek"][value="' + v + '"]').checked; }
-  function infYuz(){ return q('input[name="yuz"]:checked').value === 'influencer'; }
-  function infIsler(){ return qa('input[name="inf"]:checked'); }
-  function kucuk(t){ return t.toLocaleLowerCase('tr-TR'); }
-  function grafikAdet(){ var v = parseInt(q('[data-grafik-adet]').value, 10); if (!(v >= 1)) v = 1; if (v > 60) v = 60; return v; }
+  function tl(n){ return Math.round(n).toLocaleString('tr-TR') + ' ₺'; }
+  function sayi(k){ var x = q('[data-sayi="' + k + '"]'), v = parseInt(x.value, 10), mx = +x.max; if (!(v >= 0)) v = 0; if (v > mx) v = mx; return v; }
+  function isaret(n){ var x = q('input[name="' + n + '"]'); return x && x.checked; }
+  function infVideo(){ return q('input[name="paket"]:checked').value !== 'paketsiz' && q('input[name="yuz"]:checked').value === 'influencer'; }
+  var ISLER = { video: 'videoda influencer', story: 'story paylaşımı', davet: 'açılış / özel gün daveti' };
 
-  // Influencer işleri en düşük ("’den başlayan") fiyatla tutara girer; kesin teklif WhatsApp'ta (kullanıcı 2026-11-28).
-  var DEN = '’den';
   function durum(){
-    var s = { satirlar: [], mesaj: [], aylik: 0, tek: 0, teklif: false };
-    function ekle(sol, sag, msj){ s.satirlar.push([sol, sag]); s.mesaj.push(msj || (sol + (sag ? ' — ' + sag : ''))); }
+    var s = { satir: [], aylik: 0, tek: 0, ay: 0, hediye: 0, notlar: [] };
+    function ekle(sol, sag){ s.satir.push([sol, sag]); }
     var pk = q('input[name="paket"]:checked');
     if (pk.value !== 'paketsiz') {
-      var f = +pk.getAttribute('data-fiyat'); s.aylik += f;
-      ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(f) + ' / ay');
-      var y = q('input[name="yuz"]:checked').value;
-      if (y === 'ekip') { s.aylik += EKIP; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(EKIP) + ' / ay'); }
-      else if (y === 'kendi') ekle('Videolarda siz ya da çalışanınız', 'Dahil');
+      s.ay = +pk.getAttribute('data-ay'); s.aylik += +pk.getAttribute('data-fiyat');
+      ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(+pk.getAttribute('data-fiyat')) + ' / ay');
+      // "4 videonun 3'ü influencer, 1'i siz" gibi dağılım (kullanıcı 2026-11-28)
+      var yz = q('input[name="yuz"]:checked').value;
+      if (yz === 'ekip') { s.aylik += F.ekip; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(F.ekip) + ' / ay'); }
+      else if (yz === 'kendi') ekle('Videolarda siz ya da çalışanınız', 'Dahil');
+      else if (!Object.keys(F.inf).some(function(g){ return sayi(g + '-video') > 0; })) ekle('Videolarda influencer (seçim yapın)', '');
     } else ekle('Paketsiz, sadece hizmet', '');
-    if (infYuz()) { s.teklif = true; s.tek += INF_VIDEO; ekle('Videolarda influencer + story hediye', tl(INF_VIDEO) + DEN);
-      if (q('input[name="inf-paylasim"]').checked) { s.tek += INF_PAYLASIM; ekle('Video influencer hesabında da', '+' + tl(INF_PAYLASIM)); } }
-    var ii = infIsler();
-    ii.forEach(function(x){
-      var m = +x.getAttribute('data-min'); s.teklif = true; s.tek += m;
-      var ad = x.getAttribute('data-ad'); if (!/^Influencer/.test(ad)) ad = 'Influencer · ' + kucuk(ad);
-      ekle(ad, tl(m) + DEN);
+    // Videoda influencer en fazla 4; 4'ünde videolara %10. Story + davette 5'te %10, 10'da %20 (kullanıcı 2026-11-28).
+    var vTaban = 0, dTaban = 0, kisi = 0, video = 0, davet = 0;
+    ['video', 'story', 'davet'].forEach(function(k){  // önce paket videoları, sonra story, sonra davet
+      Object.keys(F.inf).forEach(function(g){
+        var n = sayi(g + '-' + k); if (!n) return;
+        if (k === 'video' && !infVideo()) return;  // videoda influencer: paketli ve "Influencer" seçiliyse
+        var t = n * F.inf[g][k];
+        if (k === 'video') { video += n; vTaban += t; } else { kisi += n; dTaban += t; }
+        if (k === 'davet') davet += n;
+        ekle(n + ' × ' + ISLER[k] + ' (' + F.inf[g].ad + ')', tl(t));
+      });
     });
-    if (s.teklif) {
-      if (ii.some(function(x){ return x.value === 'davet'; })) { var tarih = q('#etkinlik-tarih').value;
-        if (tarih) { var p = tarih.split('-'); ekle('Etkinlik tarihi', p[2] + '.' + p[1] + '.' + p[0]); } }
+    var vInd = video >= F.videoMax ? Math.round(vTaban * F.videoIndirim / 100) : 0;
+    if (vInd) ekle('Video indirimi %' + F.videoIndirim + ' (' + video + ' influencer)', '−' + tl(vInd));
+    var oran = 0; F.indirim.forEach(function(r){ if (!oran && kisi >= r[0]) oran = r[1]; });
+    var dInd = Math.round(dTaban * oran / 100);
+    if (oran) ekle('Toplu indirim %' + oran + ' (' + kisi + ' story / davet)', '−' + tl(dInd));
+    var taban = vTaban + dTaban, ind = vInd + dInd;
+    var pay = isaret('paylasim') && video ? video * F.paylasim : 0;
+    if (pay) ekle(video + ' × video influencer hesabında da', tl(pay));
+    s.tek += taban - ind + pay;
+    s.hediye = video + davet;
+    if (davet) {
+      var tarih = q('#etkinlik-tarih').value; if (tarih) { var p = tarih.split('-'); ekle('Etkinlik tarihi', p[2] + '.' + p[1] + '.' + p[0]); }
+      if (isaret('izmir-disi')) s.notlar.push('Etkinlik İzmir dışında: yol ve konaklama ayrıca.');
     }
-    if (isaretli('meta')) { s.aylik += META; ekle('Meta reklam yönetimi', tl(META) + ' / ay', 'Meta reklam yönetimi — ' + tl(META) + ' / ay (reklam harcaması Meta’ya ayrıca)'); }
-    if (isaretli('grafik')) { var ga = grafikAdet(); s.aylik += ga * GRAFIK; ekle('Grafik tasarım × ' + ga, tl(ga * GRAFIK) + ' / ay'); }
-    if (isaretli('web')) { s.tek += WEB; ekle('Markanıza özel web sitesi', tl(WEB)); }
-    if (isaretli('tur')) { s.tek += TUR; ekle('Emlak projelerine 360° sanal tur', tl(TUR)); }
+    if (isaret('meta')) { s.aylik += F.meta; ekle('Meta reklam yönetimi', tl(F.meta) + ' / ay'); }
+    var gr = sayi('grafik'); if (gr) { s.aylik += gr * F.grafik; ekle(gr + ' × grafik tasarım', tl(gr * F.grafik) + ' / ay'); }
+    if (isaret('web')) { s.tek += F.web; ekle('Markanıza özel web sitesi', tl(F.web)); }
+    var tu = sayi('tur'); if (tu) { s.tek += tu * F.tur; ekle(tu + ' × 360° sanal tur', tl(tu * F.tur)); }
     return s;
   }
 
-  function dlSatir(ad, deger, ana, den){
-    var dt = document.createElement('dt'); dt.textContent = ad;
-    var dd = document.createElement('dd'); dd.textContent = tl(deger) + (den ? DEN : '');
-    if (ana) { dt.className = dd.className = 'ana'; }
-    toplam.appendChild(dt); toplam.appendChild(dd);
+  function satirDl(dl, ad, deger, ana){
+    var dt = document.createElement('dt'), dd = document.createElement('dd');
+    dt.textContent = ad; dd.textContent = tl(deger); if (ana) dt.className = dd.className = 'ana';
+    dl.appendChild(dt); dl.appendChild(dd);
   }
-
   function ciz(){
     var paketsiz = q('input[name="paket"]:checked').value === 'paketsiz';
-    qa('[data-paketli]').forEach(function(el){ el.hidden = paketsiz; });
-    q('[data-yuz-secim]').classList.toggle('tek', paketsiz);
-    var yb = q('[data-yuz-baslik]'); if (yb) yb.textContent = paketsiz ? 'Videoda influencer' : 'Videolarda kim olsun?';
-    var ii = infIsler();
-    q('[data-inf-video]').hidden = !infYuz();
-    q('[data-davet-tarih]').hidden = !ii.some(function(x){ return x.value === 'davet'; });
-    q('[data-grafik-ucret]').textContent = tl(grafikAdet() * GRAFIK) + ' / ay';
-    var s = durum();
-    ozet.innerHTML = '';
-    s.satirlar.forEach(function(r){
-      var li = document.createElement('li'); var x = document.createElement('span'); x.textContent = r[0];
-      var y = document.createElement('b'); y.textContent = r[1]; li.appendChild(x); li.appendChild(y); ozet.appendChild(li);
+    q('[data-adim-video]').hidden = paketsiz;
+    q('[data-inf-video-alan]').hidden = !infVideo();
+    var video = 0, davet = 0;
+    Object.keys(F.inf).forEach(function(g){ video += infVideo() ? sayi(g + '-video') : 0; davet += sayi(g + '-davet'); });
+    q('[data-paylasim-satir]').classList.toggle('pasif', !video);
+    q('[data-davet-alan]').hidden = !davet;
+    // 4 video influencer dolunca: + düğmeleri kapanır, hiç seçilmemiş aralıklar soluklaşır
+    var dolu = video >= F.videoMax;
+    q('[data-video-sayac]').textContent = video + ' / ' + F.videoMax + ' seçildi' + (dolu ? ' · %' + F.videoIndirim + ' indirim' : '');
+    q('.video-hak').classList.toggle('tamam', dolu);
+    // 4 videonun hepsinde influencer varsa "ben ya da çalışanım" ve "Tepkime ekibi" kapanır (kullanıcı 2026-11-28)
+    Object.keys(F.inf).forEach(function(g){
+      var inp = q('[data-sayi="' + g + '-video"]'), satir = inp.closest('.inf-satir');
+      inp.parentNode.querySelector('[data-art="1"]').disabled = dolu;
+      satir.classList.toggle('kapali', dolu && sayi(g + '-video') === 0);
     });
-    toplam.innerHTML = '';
-    // Toplam satırı yok, aylık öne çıkar (kullanıcı 2026-11-28: "toplam yazmasın, aylık yazsın")
-    if (s.aylik) dlSatir('Aylık', s.aylik, true);
-    if (s.tek) dlSatir('Tek seferlik', s.tek, !s.aylik, s.teklif);
-    toplam.hidden = !(s.aylik || s.tek);
-    q('[data-teklif-not]').hidden = !s.teklif;
-    var d = s.teklif ? DEN : '';
-    altMetin.textContent = s.aylik ? 'Aylık ' + tl(s.aylik) : s.tek ? tl(s.tek) + d : 'Seçimlerinizi gönderin';
-  }
-
-  function bas(){
-    var satir = ['Merhaba, Tepkime sitesinden yazıyorum.'];
-    var isl = q('#isletme').value.trim(), sh = q('#sehir').value.trim();
-    if (isl) satir.push('İşletme: ' + isl); if (sh) satir.push('Şehir: ' + sh);
-    return satir;
+    qa('.inf-satir').forEach(function(sat){ var i = sat.querySelector('[data-sayi]'); sat.classList.toggle('secili', sayi(i.getAttribute('data-sayi')) > 0); });
+    var s = durum(), ul = q('[data-ozet]'), dl = q('[data-toplam]');
+    ul.innerHTML = '';
+    s.satir.forEach(function(r){ var li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('b');
+      a.textContent = r[0]; b.textContent = r[1]; li.appendChild(a); li.appendChild(b); ul.appendChild(li); });
+    dl.innerHTML = '';
+    // Toplam satırı yok, aylık öne çıkar (kullanıcı 2026-11-28)
+    if (s.aylik) satirDl(dl, 'Aylık', s.aylik, true);
+    if (s.tek) satirDl(dl, 'Tek seferlik', s.tek, !s.aylik);
+    dl.hidden = !(s.aylik || s.tek);
+    var h = q('[data-hediye]'); h.hidden = !s.hediye && !s.notlar.length;
+    h.textContent = (s.hediye ? '+ ' + s.hediye + ' story hediye. ' : '') + s.notlar.join(' ');
+    q('[data-alt-bar-metin]').textContent = s.aylik ? 'Aylık ' + tl(s.aylik) : s.tek ? tl(s.tek) : 'Seçim yapın';
   }
   function mesaj(){
-    var s = durum(), satir = bas();
-    satir.push('', 'Seçimlerim:'); s.mesaj.forEach(function(m){ satir.push('- ' + m); });
-    if (s.aylik || s.tek) satir.push('');
-    if (s.aylik) satir.push('Aylık: ' + tl(s.aylik));
-    var d = s.teklif ? DEN + ' başlayan' : '';
-    if (s.tek) satir.push('Tek seferlik: ' + tl(s.tek) + d);
-    if (s.aylik || s.tek) satir.push('(Fiyatlar KDV dahil)');
-    if (s.teklif) satir.push('', 'Influencer işleri için kesin teklifinizi bekliyorum.');
-    return satir.join('\n');
+    var s = durum(), m = ['Merhaba, Tepkime sitesinden yazıyorum.'];
+    var isl = q('#isletme').value.trim(); if (isl) m.push('İşletme: ' + isl);
+    m.push('', 'Seçimlerim:'); s.satir.forEach(function(r){ m.push('- ' + r[0] + (r[1] ? ' — ' + r[1] : '')); });
+    if (s.hediye) m.push('- Hediye: ' + s.hediye + ' story');
+    s.notlar.forEach(function(n){ m.push('- ' + n); });
+    m.push('');
+    if (s.aylik) m.push('Aylık: ' + tl(s.aylik));
+    if (s.tek) m.push('Tek seferlik: ' + tl(s.tek));
+    m.push('(Fiyatlar KDV dahil)');
+    return m.join('\n');
   }
-
-  function bildir(t){ bildirim.textContent = t; bildirim.hidden = false; clearTimeout(bildir.z); bildir.z = setTimeout(function(){ bildirim.hidden = true; }, 6000); }
-  function git(m){
+  function git(t){
     var no = document.body.getAttribute('data-wa');
-    if (no) { window.open('https://wa.me/' + no + '?text=' + encodeURIComponent(m), '_blank', 'noopener'); return; }
-    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(m).catch(function(){});
-    bildir('WhatsApp hattımız çok yakında burada. Mesajınız kopyalandı.');
+    if (no) { window.open('https://wa.me/' + no + '?text=' + encodeURIComponent(t), '_blank', 'noopener'); return; }
+    var b = q('[data-bildirim]'); b.textContent = 'Mesajınız kopyalandı.'; b.hidden = false;
+    if (navigator.clipboard) navigator.clipboard.writeText(t).catch(function(){});
   }
   qa('[data-wa-git]').forEach(function(b){ b.addEventListener('click', function(){ git(mesaj()); }); });
-
-  // Paketsizken tek görünen "Influencer" kartına tekrar dokununca seçim kalksın
-  var infR = q('input[name="yuz"][value="influencer"]'), infOnce = false;
-  infR.parentNode.addEventListener('pointerdown', function(){ infOnce = infR.checked; });
-  infR.addEventListener('click', function(){
-    if (infOnce && q('input[name="paket"]:checked').value === 'paketsiz') { q('input[name="yuz"][value="kendi"]').checked = true; ciz(); }
-    infOnce = false;
-  });
-  qa('#hizmet input, #hizmet select').forEach(function(i){ i.addEventListener('change', ciz); });
-  var ga = q('[data-grafik-adet]');
-  ga.addEventListener('input', function(){ q('input[name="ek"][value="grafik"]').checked = true; ciz(); });
-  ga.addEventListener('blur', function(){ ga.value = grafikAdet(); ciz(); });
-  qa('[data-adet]').forEach(function(b){ b.addEventListener('click', function(){
-    ga.value = Math.min(60, Math.max(1, grafikAdet() + (+b.getAttribute('data-adet'))));
-    q('input[name="ek"][value="grafik"]').checked = true; ciz();
+  function videoTopla(haric){ return Object.keys(F.inf).reduce(function(t, g){ return t + (g + '-video' === haric ? 0 : sayi(g + '-video')); }, 0); }
+  function sinirla(i){
+    var k = i.getAttribute('data-sayi');
+    if (/-video$/.test(k)) { var bos = F.videoMax - videoTopla(k); if (sayi(k) > bos) i.value = Math.max(0, bos); }
+  }
+  qa('[data-art]').forEach(function(b){ b.addEventListener('click', function(){
+    var i = b.parentNode.querySelector('input'); i.value = Math.max(+i.min, Math.min(+i.max, (parseInt(i.value, 10) || 0) + (+b.getAttribute('data-art')))); sinirla(i); ciz();
   }); });
-
+  qa('[data-sayi]').forEach(function(i){ i.addEventListener('input', function(){ sinirla(i); }); });
+  qa('main input').forEach(function(i){ i.addEventListener('input', ciz); i.addEventListener('change', ciz); });
+  qa('[data-sayi]').forEach(function(i){ i.addEventListener('blur', function(){ i.value = sayi(i.getAttribute('data-sayi')); ciz(); }); });
   var hz = q('#hizmet');
   if ('IntersectionObserver' in window && hz) {
     var altGit = q('[data-alt-git]'), altWa = q('[data-alt-wa]');
@@ -442,6 +450,7 @@
   }
   ciz();
 })();
+
 </script>
 </body>
 </html>
