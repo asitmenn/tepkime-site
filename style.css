@@ -547,14 +547,9 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 @keyframes serit-kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.serit-ray{animation:none}}
 /* Giriş: altın imza */
-/* "İzmir'den başladık." imzası: kendi çizimimiz (SVG), kalemle yazılıyormuş gibi belirir (kullanıcı 2026-11-28) */
-.imza{margin:0 0 10px;line-height:0}
-.imza-svg{display:block;height:clamp(56px,6.4vw,70px);width:auto;max-width:100%;overflow:visible}
-.imza-svg mask path{fill:none;stroke:#fff;stroke-width:14;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:0;animation:imz-yaz linear both}
-.imza-svg .imz-nokta{transform-box:fill-box;transform-origin:center;animation:imz-nokta .28s ease-out both}
-@keyframes imz-yaz{from{stroke-dashoffset:1.001}to{stroke-dashoffset:0}}
-@keyframes imz-nokta{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
-@media (prefers-reduced-motion:reduce){.imza-svg mask path,.imza-svg .imz-nokta{animation:none}}
+.imza{margin:0 0 6px;font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:clamp(38px,5vw,54px);line-height:1.1;font-weight:400;background:linear-gradient(100deg,#B8860B 0%,#FFD86B 30%,#FFF1B8 45%,#E9B640 60%,#B8860B 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:altin-parla 6s ease-in-out infinite;padding-right:8px}
+@keyframes altin-parla{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media (prefers-reduced-motion:reduce){.imza{animation:none}}
 
 /* Telefonda alt çubuk fiyatı (kullanıcı 2026-11-28): aylık + tek seferlik, değişince kısaca parlar */
 .alt-fiyat{display:flex;flex-direction:column;min-width:0;line-height:1.25}
