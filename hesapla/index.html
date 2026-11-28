@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795834845">
+<link rel="stylesheet" href="/style.css?v=1795834925">
 </head>
 <body data-wa="905551890064" class="hesapla">
 <header class="ust">
@@ -108,6 +108,13 @@
   function tl(n){ return Math.round(n).toLocaleString('tr-TR') + ' ₺'; }
   function sayi(k){ var x = q('[data-sayi="' + k + '"]'), v = parseInt(x.value, 10), mx = +x.max; if (!(v >= 0)) v = 0; if (v > mx) v = mx; return v; }
   function isaret(n){ var x = q('input[name="' + n + '"]'); return x && x.checked; }
+  function ek(n){ return n + ({1: '’i', 2: '’si', 3: '’ü', 4: '’ü'}[n] || ''); }
+  function videoDagilim(v){
+    var kim = q('input[name="yuz"]:checked').value === 'ekip' ? 'Tepkime ekibinden sunucu' : 'siz ya da çalışanınız', M = F.videoMax;
+    if (!v) return 'Videolarda ' + kim;
+    if (v >= M) return M + ' videonun ' + ek(M) + ' influencer';
+    return M + ' videonun ' + ek(v) + ' influencer, ' + ek(M - v) + ' ' + kim;
+  }
   var ISLER = { video: 'videoda influencer', story: 'story paylaşımı', davet: 'açılış / özel gün daveti' };
 
   function durum(){
@@ -117,10 +124,11 @@
     if (pk.value !== 'paketsiz') {
       s.ay = +pk.getAttribute('data-ay'); s.aylik += +pk.getAttribute('data-fiyat');
       ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(+pk.getAttribute('data-fiyat')) + ' / ay');
-      var vDolu = Object.keys(F.inf).reduce(function(t, g){ return t + sayi(g + '-video'); }, 0) >= F.videoMax;
-      if (vDolu) {}  // 4 videonun hepsinde influencer var: ekip / kendi satırı yok
-      else if (q('input[name="yuz"]:checked').value === 'ekip') { s.aylik += F.ekip; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(F.ekip) + ' / ay'); }
-      else ekle('Videolarda siz ya da çalışanınız', 'Dahil');
+      // "4 videonun 3'ü influencer, 1'i siz" gibi dağılım (kullanıcı 2026-11-28)
+      var vSay = Object.keys(F.inf).reduce(function(t, g){ return t + sayi(g + '-video'); }, 0);
+      var ekipMi = q('input[name="yuz"]:checked').value === 'ekip' && vSay < F.videoMax;
+      if (ekipMi) s.aylik += F.ekip;
+      ekle(videoDagilim(vSay), vSay >= F.videoMax ? '' : ekipMi ? '+' + tl(F.ekip) + ' / ay' : 'Dahil');
     } else ekle('Paketsiz, sadece hizmet', '');
     // Videoda influencer en fazla 4; 4'ünde videolara %10. Story + davette 5'te %10, 10'da %20 (kullanıcı 2026-11-28).
     var vTaban = 0, dTaban = 0, kisi = 0, video = 0, davet = 0;
@@ -175,7 +183,8 @@
     // 4 videonun hepsinde influencer varsa "ben ya da çalışanım" ve "Tepkime ekibi" kapanır (kullanıcı 2026-11-28)
     qa('input[name="yuz"]').forEach(function(r){ r.disabled = dolu; r.closest('label').classList.toggle('kapali', dolu); });
     if (dolu) q('input[name="yuz"][value="kendi"]').checked = true;
-    q('[data-yuz-not]').hidden = !dolu;
+    var vn = Object.keys(F.inf).reduce(function(t, g){ return t + sayi(g + '-video'); }, 0), yn = q('[data-yuz-not]');
+    yn.hidden = paketsiz || !vn; yn.textContent = videoDagilim(vn) + '.';
     Object.keys(F.inf).forEach(function(g){
       var inp = q('[data-sayi="' + g + '-video"]'), satir = inp.closest('.inf-satir');
       inp.parentNode.querySelector('[data-art="1"]').disabled = dolu;
