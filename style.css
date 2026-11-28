@@ -413,3 +413,36 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .oynat::before{content:"";border-style:solid;border-width:14px 0 14px 23px;border-color:transparent transparent transparent #fff;margin-left:6px}
 .oynat:hover{background:var(--rec);transform:translate(-50%,-50%) scale(1.06)}
 .oynat:focus-visible{outline:2px solid var(--rec-yazi);outline-offset:3px}
+/* ---- Çok sayfa + tek sepet (kullanıcı 2026-11-28) ---- */
+.adimlar-form{counter-reset:adim}
+.adimlar-form > .adim{counter-increment:adim}
+.adim > legend .no::before{content:counter(adim)}
+.digerler{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.digerler:empty{display:none}
+.diger{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px dashed var(--cizgi2);border-radius:14px;background:var(--kart);text-decoration:none;color:var(--yazi);transition:border-color .15s}
+.diger:hover{border-color:var(--ikinci)}
+.diger-ust{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.diger-ust b{font-size:16px}
+.diger-ust i{font-style:normal;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--rec);color:#fff;white-space:nowrap}
+.diger > span{font-size:13px;color:var(--ikinci)}
+.diger em{font-style:normal;font-size:13px;font-weight:600;color:var(--yazi);margin-top:4px}
+.sifirla{align-self:flex-start;background:none;border:0;padding:0;color:var(--ikinci);font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+.sifirla:hover{color:var(--yazi)}
+.hero-kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:16px;min-width:0}
+.kart-baslik{margin:0;font-size:18px;letter-spacing:-0.01em}
+.tablo-kap{overflow-x:auto}
+.fiyat-tablo{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.fiyat-tablo th,.fiyat-tablo td{padding:10px 8px;text-align:right;border-top:1px solid var(--cizgi);white-space:nowrap}
+.fiyat-tablo thead th{border-top:0;color:var(--ikinci);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.fiyat-tablo th[scope="row"],.fiyat-tablo thead th:first-child{text-align:left}
+.fiyat-tablo th[scope="row"]{font-weight:700}
+.fiyat-liste{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.fiyat-liste li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-top:1px solid var(--cizgi);font-size:14px}
+.fiyat-liste li span{color:var(--ikinci);min-width:0}
+.fiyat-liste li b{text-align:right;font-weight:600}
+.kart-fiyat{margin-top:auto;font-weight:700;font-variant-numeric:tabular-nums}
+.kart-link{margin-top:auto;font-size:14px;font-weight:600;color:var(--yazi)}
+.farklar.dort{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ust nav a[aria-current="page"]{color:var(--yazi)}
+@media (max-width:640px){.digerler,.farklar.dort{grid-template-columns:minmax(0,1fr)}}
+#fiyatlar{scroll-margin-top:90px}
