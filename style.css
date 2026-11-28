@@ -529,18 +529,24 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .izmir-sec legend{font-weight:700;margin-bottom:10px}
 .kmp-not{margin-top:14px}
 @media (max-width:900px){.kmp-kartlar{grid-template-columns:minmax(0,1fr)}.izmir{grid-template-columns:minmax(0,1fr);padding:24px}}
-/* ---- Kayan CTA şeritleri (kullanıcı 2026-11-28) ---- */
-.serit{display:block;width:100%;overflow:hidden;border:0;padding:16px 0;margin:0;cursor:pointer;text-decoration:none;font:inherit;font-size:clamp(18px,2.2vw,26px);font-weight:800;letter-spacing:-0.01em;line-height:1;white-space:nowrap}
-.serit-kirmizi{background:var(--rec);color:#fff}
-.serit-altin{background:linear-gradient(90deg,#FFE066,#FFB020);color:#1E1400}
-.serit-yesil{background:#25D366;color:#072B16}
-.serit-ray{display:inline-flex;width:max-content;animation:serit-kay 38s linear infinite;will-change:transform}
-.serit-ray.ters{animation-direction:reverse}
+/* ---- Kayan CTA şeritleri (kullanıcı 2026-11-28; sonra "daha ince, reklam gibi durmasın" → koyu zemin, renkli yazı) ---- */
+.serit{display:block;width:100%;overflow:hidden;border:0;border-block:1px solid var(--cizgi);padding:9px 0;margin:0;cursor:pointer;text-decoration:none;font:inherit;font-size:14px;font-weight:600;letter-spacing:.02em;line-height:1;white-space:nowrap;background:var(--kart)}
+.serit-kirmizi{color:var(--yazi)}
+.serit-kirmizi .serit-ayrac{color:var(--rec-yazi)}
+.serit-altin{color:#FFD166}
+.serit-altin .serit-ayrac{color:#FFB020}
+.serit-yesil{color:#5BE08F}
+.serit-yesil .serit-ayrac{color:#25D366}
+.serit-ray{display:inline-flex;width:max-content;animation:serit-kay 45s linear infinite;will-change:transform}
 .serit-ray>span{display:inline-flex;align-items:center}
-.serit-oge{padding:0 22px}
-.serit-ayrac{font-size:.7em;opacity:.75}
+.serit-oge{padding:0 18px}
+.serit-ayrac{font-size:10px}
 .serit:hover .serit-ray,.serit:focus-visible .serit-ray{animation-play-state:paused}
-.serit:hover .serit-oge{text-decoration:underline;text-underline-offset:4px}
-.serit:focus-visible{outline:3px solid var(--yazi);outline-offset:-3px}
+.serit:hover .serit-oge{text-decoration:underline;text-underline-offset:3px}
+.serit:focus-visible{outline:2px solid var(--yazi);outline-offset:-2px}
 @keyframes serit-kay{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.serit-ray{animation:none}}
+/* Giriş: altın imza */
+.imza{margin:0 0 6px;font-family:"Great Vibes","Segoe Script","Brush Script MT",cursive;font-size:clamp(38px,5vw,54px);line-height:1.1;font-weight:400;background:linear-gradient(100deg,#B8860B 0%,#FFD86B 30%,#FFF1B8 45%,#E9B640 60%,#B8860B 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:altin-parla 6s ease-in-out infinite;padding:.3em .25em .12em 0;margin-top:-.3em}
+@keyframes altin-parla{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media (prefers-reduced-motion:reduce){.imza{animation:none}}
