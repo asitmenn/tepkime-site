@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795823958">
+<link rel="stylesheet" href="/style.css?v=1795824485">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -29,7 +29,7 @@
   <div class="kap ust-in">
     <a class="logo" href="/" aria-label="Tepkime ana sayfa"><span class="nokta" aria-hidden="true"></span>tepkime</a>
     <nav aria-label="Ana menü">
-      <a href="#nasil">Nasıl çalışır</a><a href="#hakkimizda">Hakkımızda</a><a href="#hizmet">Hizmetler</a><a href="#sss">SSS</a>
+      <a href="#isler">Örnek işler</a><a href="#nasil">Nasıl çalışır</a><a href="#hakkimizda">Hakkımızda</a><a href="#hizmet">Hizmetler</a><a href="#sss">SSS</a>
     </nav>
     <div class="ust-sag">
       <button type="button" class="wa-ikon" data-wa-git aria-label="WhatsApp'tan iletişime geç" title="WhatsApp'tan iletişime geç"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8L4 20z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.9-.4 1.6c-3.6.4-7.9-3.9-7.5-7.5l1.6-.4.9 1.8L9 9.5z"/></svg></button>
@@ -66,6 +66,22 @@
 </section>
 
 
+<section id="isler" class="bolum" aria-labelledby="isler-h">
+  <div class="kap">
+    <div class="bolum-bas">
+      <h2 id="isler-h">Örnek işler</h2>
+      <p>Farklı sektörler için hazırladığımız örnek konseptler. Sizin işletmenizi de böyle anlatıyoruz: kısa, hikâyeli ve akılda kalan.</p>
+    </div>
+    <div class="isler">
+      <figure class="is"><video class="is-video" muted loop playsinline preload="none" poster="/static/is/ornek-burger.jpg" aria-label="Burgerci: restoran tanıtımı için örnek konsept video" data-oto><source src="/static/is/ornek-burger.mp4" type="video/mp4"></video><figcaption><b>Burgerci</b><span>Restoran tanıtımı · örnek</span></figcaption></figure><figure class="is"><video class="is-video" muted loop playsinline preload="none" poster="/static/is/ornek-klinik.jpg" aria-label="Diş kliniği: klinik tanıtımı için örnek konsept video" data-oto><source src="/static/is/ornek-klinik.mp4" type="video/mp4"></video><figcaption><b>Diş kliniği</b><span>Klinik tanıtımı · örnek</span></figcaption></figure><figure class="is"><video class="is-video" muted loop playsinline preload="none" poster="/static/is/ornek-emlak.jpg" aria-label="Havuzlu rezidans: emlak tanıtımı için örnek konsept video" data-oto><source src="/static/is/ornek-emlak.mp4" type="video/mp4"></video><figcaption><b>Havuzlu rezidans</b><span>Emlak tanıtımı · örnek</span></figcaption></figure><figure class="is"><video class="is-video" muted loop playsinline preload="none" poster="/static/is/ornek-magaza.jpg" aria-label="Butik açılışı: mağaza açılışı için örnek konsept video" data-oto><source src="/static/is/ornek-magaza.mp4" type="video/mp4"></video><figcaption><b>Butik açılışı</b><span>Mağaza açılışı · örnek</span></figcaption></figure><figure class="is"><video class="is-video" muted loop playsinline preload="none" poster="/static/is/ornek-kuyumcu.jpg" aria-label="Kuyumcu: kuyumcu tanıtımı için örnek konsept video" data-oto><source src="/static/is/ornek-kuyumcu.mp4" type="video/mp4"></video><figcaption><b>Kuyumcu</b><span>Kuyumcu tanıtımı · örnek</span></figcaption></figure>
+      <div class="is is-cta">
+        <span class="rec rec-statik" aria-hidden="true"><i></i>SIRADAKİ</span>
+        <b>Sıradaki video sizin işletmeniz.</b>
+        <a class="btn btn-ana" href="#hizmet">Hizmetinizi oluşturun</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="nasil" class="bolum" aria-labelledby="nasil-h">
   <div class="kap">
@@ -251,7 +267,7 @@
   if (!az && 'IntersectionObserver' in window) {
     var gel = Array.prototype.slice.call(document.querySelectorAll(
       '.hero-metin > *, .vizor, .bolum-bas, .adimlar li, .farklar > div, .kurucu-in > img, .kurucu-metin > *, ' +
-      '.istatistik > div, .sss details, .adimlar-form > .adim, .son-in > *, .alt-in > *'));
+      '.istatistik > div, .sss details, .adimlar-form > .adim, .isler > *, .son-in > *, .alt-in > *'));
     document.documentElement.classList.add('hareket');
     var sira = new Map();
     gel.forEach(function(el){
