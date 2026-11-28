@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795834623">
+<link rel="stylesheet" href="/style.css?v=1795834845">
 </head>
 <body data-wa="905551890064" class="hesapla">
 <header class="ust">
@@ -41,6 +41,7 @@
             <label class="secim"><input type="radio" name="yuz" value="ekip">
               <span class="secim-ic"><span class="secim-ust"><b>Videolarda Tepkime ekibinden biri</b></span><span class="secim-fiyat">+5.000 ₺ / ay</span></span></label>
           </div>
+          <p class="ipucu ipucu-ust" data-yuz-not hidden>4 paket videosunun hepsinde influencer var.</p>
         </fieldset>
 
         <fieldset class="adim" data-adim-video>
@@ -116,7 +117,9 @@
     if (pk.value !== 'paketsiz') {
       s.ay = +pk.getAttribute('data-ay'); s.aylik += +pk.getAttribute('data-fiyat');
       ekle(pk.getAttribute('data-ad') + ' · 4 Reels + 4 Story', tl(+pk.getAttribute('data-fiyat')) + ' / ay');
-      if (q('input[name="yuz"]:checked').value === 'ekip') { s.aylik += F.ekip; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(F.ekip) + ' / ay'); }
+      var vDolu = Object.keys(F.inf).reduce(function(t, g){ return t + sayi(g + '-video'); }, 0) >= F.videoMax;
+      if (vDolu) {}  // 4 videonun hepsinde influencer var: ekip / kendi satırı yok
+      else if (q('input[name="yuz"]:checked').value === 'ekip') { s.aylik += F.ekip; ekle('Videolarda Tepkime ekibinden sunucu', '+' + tl(F.ekip) + ' / ay'); }
       else ekle('Videolarda siz ya da çalışanınız', 'Dahil');
     } else ekle('Paketsiz, sadece hizmet', '');
     // Videoda influencer en fazla 4; 4'ünde videolara %10. Story + davette 5'te %10, 10'da %20 (kullanıcı 2026-11-28).
@@ -169,6 +172,10 @@
     var dolu = video >= F.videoMax;
     q('[data-video-sayac]').textContent = video + ' / ' + F.videoMax + ' seçildi' + (dolu ? ' · %' + F.videoIndirim + ' indirim' : '');
     q('.video-hak').classList.toggle('tamam', dolu);
+    // 4 videonun hepsinde influencer varsa "ben ya da çalışanım" ve "Tepkime ekibi" kapanır (kullanıcı 2026-11-28)
+    qa('input[name="yuz"]').forEach(function(r){ r.disabled = dolu; r.closest('label').classList.toggle('kapali', dolu); });
+    if (dolu) q('input[name="yuz"][value="kendi"]').checked = true;
+    q('[data-yuz-not]').hidden = !dolu;
     Object.keys(F.inf).forEach(function(g){
       var inp = q('[data-sayi="' + g + '-video"]'), satir = inp.closest('.inf-satir');
       inp.parentNode.querySelector('[data-art="1"]').disabled = dolu;

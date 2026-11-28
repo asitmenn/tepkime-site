@@ -485,3 +485,4 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .alt-grup{display:flex;flex-direction:column;gap:6px}
 .alt-grup-bas{font-size:15px}
 .alt-grup-not{font-size:13px;color:var(--ikinci);margin-bottom:4px}
+.secim.kapali{opacity:.35;pointer-events:none}
