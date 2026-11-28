@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795834034">
+<link rel="stylesheet" href="/style.css?v=1795834239">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Tepkime", "url": "https://tepkime.com.tr/", "email": "bilgi@tepkime.com.tr", "sameAs": ["https://www.instagram.com/tepkime.com.tr/"], "description": "İşletmeler için video içerik ajansı", "areaServed": "TR", "foundingLocation": "İzmir"}</script>
 </head>
 <body data-wa="905551890064">
@@ -382,14 +382,13 @@
       var y = document.createElement('b'); y.textContent = r[1]; li.appendChild(x); li.appendChild(y); ozet.appendChild(li);
     });
     toplam.innerHTML = '';
-    if (s.aylik) dlSatir('Aylık', s.aylik);
-    if (s.tek) dlSatir('Tek seferlik', s.tek, false, s.teklif);
-    if (s.aylik && s.tek) dlSatir('İlk ay toplam', s.aylik + s.tek, true, s.teklif);
-    else if (s.aylik || s.tek) { toplam.lastChild.className = toplam.lastChild.previousSibling.className = 'ana'; }
+    // Toplam satırı yok, aylık öne çıkar (kullanıcı 2026-11-28: "toplam yazmasın, aylık yazsın")
+    if (s.aylik) dlSatir('Aylık', s.aylik, true);
+    if (s.tek) dlSatir('Tek seferlik', s.tek, !s.aylik, s.teklif);
     toplam.hidden = !(s.aylik || s.tek);
     q('[data-teklif-not]').hidden = !s.teklif;
     var d = s.teklif ? DEN : '';
-    altMetin.textContent = (s.aylik && s.tek) ? 'İlk ay ' + tl(s.aylik + s.tek) + d : s.aylik ? 'Aylık ' + tl(s.aylik) : s.tek ? tl(s.tek) + d : 'Seçimlerinizi gönderin';
+    altMetin.textContent = s.aylik ? 'Aylık ' + tl(s.aylik) : s.tek ? tl(s.tek) + d : 'Seçimlerinizi gönderin';
   }
 
   function bas(){
@@ -405,7 +404,6 @@
     if (s.aylik) satir.push('Aylık: ' + tl(s.aylik));
     var d = s.teklif ? DEN + ' başlayan' : '';
     if (s.tek) satir.push('Tek seferlik: ' + tl(s.tek) + d);
-    if (s.aylik && s.tek) satir.push('İlk ay toplam: ' + tl(s.aylik + s.tek) + d);
     if (s.aylik || s.tek) satir.push('(Fiyatlar KDV hariç)');
     if (s.teklif) satir.push('', 'Influencer işleri için kesin teklifinizi bekliyorum.');
     return satir.join('\n');

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795834034">
+<link rel="stylesheet" href="/style.css?v=1795834239">
 </head>
 <body data-wa="905551890064" class="hesapla">
 <header class="ust">
@@ -162,16 +162,13 @@
     s.satir.forEach(function(r){ var li = document.createElement('li'), a = document.createElement('span'), b = document.createElement('b');
       a.textContent = r[0]; b.textContent = r[1]; li.appendChild(a); li.appendChild(b); ul.appendChild(li); });
     dl.innerHTML = '';
-    if (s.aylik) satirDl(dl, 'Aylık', s.aylik);
-    if (s.tek) satirDl(dl, 'Tek seferlik', s.tek);
-    if (s.aylik && s.tek) satirDl(dl, 'İlk ay toplam', s.aylik + s.tek, !s.ay);
-    if (s.ay && s.aylik) satirDl(dl, s.ay + ' aylık sözleşme toplamı', s.aylik * s.ay + s.tek, true);
-    else if (!s.tek && s.aylik) { dl.lastChild.className = dl.lastChild.previousSibling.className = 'ana'; }
-    else if (s.tek && !s.aylik) { dl.lastChild.className = dl.lastChild.previousSibling.className = 'ana'; }
+    // Toplam satırı yok, aylık öne çıkar (kullanıcı 2026-11-28)
+    if (s.aylik) satirDl(dl, 'Aylık', s.aylik, true);
+    if (s.tek) satirDl(dl, 'Tek seferlik', s.tek, !s.aylik);
     dl.hidden = !(s.aylik || s.tek);
     var h = q('[data-hediye]'); h.hidden = !s.hediye && !s.notlar.length;
     h.textContent = (s.hediye ? '+ ' + s.hediye + ' story hediye. ' : '') + s.notlar.join(' ');
-    q('[data-alt-metin]').textContent = (s.aylik && s.tek) ? 'İlk ay ' + tl(s.aylik + s.tek) : s.aylik ? 'Aylık ' + tl(s.aylik) : s.tek ? tl(s.tek) : 'Seçim yapın';
+    q('[data-alt-metin]').textContent = s.aylik ? 'Aylık ' + tl(s.aylik) : s.tek ? tl(s.tek) : 'Seçim yapın';
   }
   function mesaj(){
     var s = durum(), m = ['Merhaba, Tepkime detaylı hesaplama sayfasından yazıyorum.'];
@@ -182,8 +179,6 @@
     m.push('');
     if (s.aylik) m.push('Aylık: ' + tl(s.aylik));
     if (s.tek) m.push('Tek seferlik: ' + tl(s.tek));
-    if (s.aylik && s.tek) m.push('İlk ay toplam: ' + tl(s.aylik + s.tek));
-    if (s.ay && s.aylik) m.push(s.ay + ' aylık sözleşme toplamı: ' + tl(s.aylik * s.ay + s.tek));
     m.push('(Fiyatlar KDV hariç)');
     return m.join('\n');
   }
