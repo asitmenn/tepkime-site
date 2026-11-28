@@ -454,3 +454,20 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 /* Grafik tasarım: "Adet" yazısı */
 .adet-kap{display:inline-flex;flex-direction:column;align-items:center;gap:4px}
 .adet-bas{font-size:12px;font-weight:600;color:var(--ikinci);letter-spacing:.04em}
+/* ---- Gizli /hesapla/ sayfası (kullanıcı 2026-11-28) ---- */
+.ust-not{font-size:14px;font-weight:600;color:var(--ikinci)}
+.h-baslik{font-size:clamp(32px,4.4vw,48px);line-height:1.05;letter-spacing:-0.03em;margin:0}
+.inf-kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.inf-kart{border:1px solid var(--cizgi2);border-radius:14px;background:var(--bg);padding:14px 16px;display:flex;flex-direction:column;gap:2px;transition:border-color .15s}
+.inf-kart.dolu{border-color:var(--yazi);box-shadow:inset 0 0 0 1px var(--yazi)}
+.inf-bas{font-size:15px;margin-bottom:6px}
+.inf-satir{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid var(--cizgi)}
+.inf-ad{display:flex;flex-direction:column;gap:2px;min-width:0}
+.inf-ad b{font-size:14px}
+.inf-ad span{font-size:13px;color:var(--ikinci);font-variant-numeric:tabular-nums}
+.inf-satir .adet button{width:34px;height:36px}
+.inf-satir .adet input{width:42px;height:36px}
+.ek-satir.pasif{opacity:.45}
+.davet-alan{display:flex;flex-direction:column;gap:10px}
+.hediye-not{color:var(--rec-yazi);font-weight:600}
+@media (max-width:640px){.inf-kartlar{grid-template-columns:minmax(0,1fr)}}
