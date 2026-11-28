@@ -447,3 +447,10 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 @media (max-width:640px){.digerler,.farklar.dort{grid-template-columns:minmax(0,1fr)}}
 #fiyatlar{scroll-margin-top:90px}
 
+/* WhatsApp yeşili butonlar (kullanıcı 2026-11-28) */
+.btn-wa{background:#25D366;color:#072B16}
+.btn-wa:hover{background:#1EBE5A}
+.btn-wa .ikon{color:#072B16}
+/* Grafik tasarım: "Adet" yazısı */
+.adet-kap{display:inline-flex;flex-direction:column;align-items:center;gap:4px}
+.adet-bas{font-size:12px;font-weight:600;color:var(--ikinci);letter-spacing:.04em}
