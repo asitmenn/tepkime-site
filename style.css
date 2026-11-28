@@ -471,3 +471,17 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .davet-alan{display:flex;flex-direction:column;gap:10px}
 .hediye-not{color:var(--rec-yazi);font-weight:600}
 @media (max-width:640px){.inf-kartlar{grid-template-columns:minmax(0,1fr)}}
+/* Videoda influencer en fazla 4 */
+.video-hak{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:12px;background:var(--kart2);border:1px solid var(--cizgi2);font-size:14px}
+.video-hak span{color:var(--ikinci);font-weight:600;font-variant-numeric:tabular-nums}
+.video-hak.tamam{border-color:#25D366}
+.video-hak.tamam span{color:#25D366}
+.inf-satir.kapali{opacity:.35;pointer-events:none}
+.adet button:disabled{opacity:.35;cursor:not-allowed}
+/* Hesaplama: paket içi / paket dışı influencer listeleri */
+.inf-liste{display:flex;flex-direction:column;border:1px solid var(--cizgi2);border-radius:14px;background:var(--bg);padding:2px 14px}
+.inf-liste .inf-satir:first-child{border-top:0}
+.inf-satir.secili .inf-ad b{color:#25D366}
+.alt-grup{display:flex;flex-direction:column;gap:6px}
+.alt-grup-bas{font-size:15px}
+.alt-grup-not{font-size:13px;color:var(--ikinci);margin-bottom:4px}
