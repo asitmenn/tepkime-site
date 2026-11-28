@@ -493,3 +493,39 @@ dl.ozet-toplam dt.ana{font-size:15px;align-self:end}
 .adim.ek-adim .ek-satir{border-top-color:#2C4466}
 .adim.ek-adim .ek-liste .ek-satir:last-child{border-bottom-color:#2C4466}
 .adim.ek-adim .inf-liste{border-color:#2C4466}
+/* ---- Kampanyalar (kullanıcı 2026-11-28): üstte yıldızlı bağlantı + kampanya sayfası ---- */
+.kampanya-link{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:800;color:#1E1400;background:linear-gradient(135deg,#FFE066,#FFB020);box-shadow:0 0 0 1px rgba(255,214,10,.35),0 6px 20px rgba(255,176,32,.25);white-space:nowrap}
+.kampanya-link .yildiz{width:16px;height:16px;animation:yildiz-don 3.2s ease-in-out infinite}
+.kampanya-link::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);transform:skewX(-20deg);animation:parilti 3.2s ease-in-out infinite}
+.kampanya-link:hover{filter:brightness(1.06)}
+@keyframes yildiz-don{0%,70%,100%{transform:rotate(0) scale(1)}80%{transform:rotate(72deg) scale(1.25)}90%{transform:rotate(144deg) scale(1)}}
+@keyframes parilti{0%,60%{left:-60%}100%{left:130%}}
+@media (prefers-reduced-motion:reduce){.kampanya-link .yildiz,.kampanya-link::after{animation:none}.kampanya-link::after{display:none}}
+@media (max-width:480px){.kampanya-link{padding:0 12px;font-size:13px}}
+.ust-baslik .yildiz,.izmir-rozet .yildiz{width:14px;height:14px;vertical-align:-2px;color:#FFD60A}
+.kmp-baslik{font-size:clamp(34px,5vw,56px);line-height:1.04;letter-spacing:-0.035em;margin:0}
+.kmp-kartlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.kmp-kart{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 24px 22px;border-radius:22px;background:var(--kart);border:1px solid var(--cizgi2);min-width:0}
+.kmp-kart.vurgu{border-color:#FFB020;box-shadow:0 0 0 1px #FFB020 inset}
+.kmp-kart h2{margin:0;font-size:22px;letter-spacing:-0.02em}
+.kmp-rozet{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--kart2);border:1px solid var(--cizgi2);color:var(--ikinci)}
+.kmp-kart.vurgu .kmp-rozet{background:#FFB020;border-color:#FFB020;color:#1E1400}
+.kmp-kisa{margin:0;color:var(--ikinci);font-size:15px}
+.kmp-liste{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.kmp-liste li{position:relative;padding-left:26px}
+.kmp-liste li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:#25D366}
+.kmp-liste li::after{content:"";position:absolute;left:5px;top:8px;width:6px;height:3px;border-left:2px solid #072B16;border-bottom:2px solid #072B16;transform:rotate(-45deg)}
+.kmp-fiyat{margin-top:auto;display:flex;flex-direction:column;gap:2px;padding-top:14px;border-top:1px solid var(--cizgi)}
+.kmp-fiyat s{font-size:14px;color:var(--ikinci)}
+.kmp-fiyat b{font-size:34px;letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
+.kmp-fiyat span{font-size:13px;color:var(--ikinci);font-weight:600}
+.kmp-fiyat.buyuk b{font-size:44px}
+.izmir{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;padding:34px;border-radius:26px;background:radial-gradient(120% 140% at 0% 0%,#3A1412 0%,#1D1D21 55%);border:1px solid #6B2420}
+.izmir h2{margin:8px 0 10px;font-size:clamp(34px,4.6vw,54px);letter-spacing:-0.035em;line-height:1.02}
+.izmir p{color:var(--ikinci);margin:0 0 16px}
+.izmir-rozet{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#FFD60A}
+.izmir-sag{display:flex;flex-direction:column;gap:16px;min-width:0}
+.izmir-sec{border:0;margin:0;padding:0;min-width:0}
+.izmir-sec legend{font-weight:700;margin-bottom:10px}
+.kmp-not{margin-top:14px}
+@media (max-width:900px){.kmp-kartlar{grid-template-columns:minmax(0,1fr)}.izmir{grid-template-columns:minmax(0,1fr);padding:24px}}
