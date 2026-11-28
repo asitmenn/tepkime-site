@@ -13,7 +13,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="/style.css?v=1795839152">
+<link rel="stylesheet" href="/style.css?v=1795840962">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="307d72e8-9d65-4dee-b119-1c0f8bae2d9e"></script>
+<script>document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href]');if(!l||l.hasAttribute('data-umami-event')||!window.umami)return;var u;try{u=new URL(l.href,location.href)}catch(x){return}var h=u.hostname.replace(/^www\./,''),ad=null;if(u.protocol==='mailto:')ad='E-posta';else if(u.protocol==='tel:')ad='Telefon';else if(h!==location.hostname.replace(/^www\./,'')){var m={'wa.me':'WhatsApp','api.whatsapp.com':'WhatsApp','instagram.com':'Instagram','ig.me':'Instagram DM','tiktok.com':'TikTok','youtube.com':'YouTube','youtu.be':'YouTube','linkedin.com':'LinkedIn','x.com':'X','twitter.com':'X','facebook.com':'Facebook'};ad=m[h]||h}if(ad)umami.track(('Tıklama: '+ad).slice(0,50),{metin:(l.innerText||l.getAttribute('aria-label')||'').trim().slice(0,100),sayfa:location.pathname})},true);</script>
 </head>
 <body data-wa="905551890064">
 <header class="ust">
@@ -66,7 +68,7 @@
   function qa(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); }
   function tl(n){ return Math.round(n).toLocaleString('tr-TR') + ' ₺'; }
   var no = document.body.getAttribute('data-wa');
-  function git(m){ window.open('https://wa.me/' + no + '?text=' + encodeURIComponent(m), '_blank', 'noopener'); }
+  function git(m){ if (window.umami) umami.track('WhatsApp: kampanya sayfası'); window.open('https://wa.me/' + no + '?text=' + encodeURIComponent(m), '_blank', 'noopener'); }
   var bas = 'Merhaba, Tepkime sitesinden yazıyorum.';
   qa('[data-kampanya]').forEach(function(b){ b.addEventListener('click', function(){ git(bas + '\n\n' + b.getAttribute('data-kampanya') + ' ile ilgileniyorum.'); }); });
   qa('[data-wa-genel]').forEach(function(b){ b.addEventListener('click', function(){ git(bas + '\n\nKampanyalarınız hakkında bilgi almak istiyorum.'); }); });
